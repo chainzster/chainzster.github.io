@@ -1,8 +1,4 @@
-/*
-  For download.html and install.html, which are written by hand and not exported from Bootstrap Studio.
-  Before the next export, delete the Download page from the Bootstrap Studio project. Otherwise the export
-  puts the old one back over the new one.
-*/
+/* For download.html, install.html and support.html. The other pages use only Bootstrap. */
 
 html { scroll-padding-top: 100px; }
 
@@ -46,7 +42,7 @@ footer .fine { color: #595a6e; font-size: .9rem; max-width: 80ch; }
 .next dt { font-weight: 600; }
 .next dd { margin: 0 0 .75rem; }
 .next code { color: #25263f; overflow-wrap: anywhere; }
-.small-print summary { cursor: pointer; color: #000139; }
+.small-print summary { cursor: pointer; color: #000139; margin-bottom: 1rem; }
 
 /* On phones and tablets. The Steam Deck has a touch screen too, but is wider. The script adds .handheld for iPads */
 .send { display: none; background: #ffe6cc; padding: 1.5rem; margin-top: 2rem; }
@@ -63,7 +59,7 @@ footer .fine { color: #595a6e; font-size: .9rem; max-width: 80ch; }
 #install summary::after { content: "+"; margin-left: auto; font-size: 1.6rem; line-height: 1; }
 #install details[open] summary::after { content: "\2212"; }
 .next li { margin-bottom: .6rem; }
-.next #problems h3 { margin-top: 1.5rem; }
+.next #problems h3, .next #questions h3 { margin-top: 1.5rem; }
 
 @media (min-width: 768px) {
   .platforms { grid-template-columns: repeat(3, 1fr); }
