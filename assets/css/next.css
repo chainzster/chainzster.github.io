@@ -71,25 +71,40 @@ footer .fine { color: #595a6e; font-size: .9rem; max-width: 80ch; }
 
 /* Home */
 .next .big { font-size: clamp(1.7rem, 3.5vw, 2.25rem); }
+.hero { text-align: center; }
+.next .hero p { margin-inline: auto; text-wrap: balance; }
+.hero h1 { max-width: 20ch; margin-inline: auto; }
 .next .under { margin-top: 1rem; }
-.numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.next .numbers { margin-top: 2rem; }
-.numbers dt { display: inline-block; background: #ff8000; color: #000139; font-size: 2.5rem; font-weight: 700; line-height: 1; padding: .3rem .6rem; }
-.next .numbers dd { margin: .75rem 0 0; max-width: 24ch; }
-.features { display: grid; gap: 1rem; margin-top: 1.5rem; }
-.feature { border: 1px solid #c3c3d0; padding: 1.5rem; }
-.feature p { margin: 0; }
-.icon-box { display: inline-grid; place-items: center; width: 3rem; height: 3rem; margin-bottom: 1rem; background: #ff8000; color: #000; font-size: 1.5rem; }
-.band { display: grid; gap: 2rem; align-items: center; background: #000139; color: #fff; padding: clamp(1.5rem, 5vw, 3rem); }
+.next figure { margin: 0; }
+.next figcaption { color: #595a6e; margin-top: .75rem; }
+
+/* The original's 4:3 picture sits in the middle of the wide one, both at full height, so the two line up */
+.next .compare { margin-top: 2.5rem; }
+.compare figcaption { text-align: center; text-wrap: balance; }
+.compare-box { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
+.compare-box img { position: absolute; top: 0; left: 50%; height: 100%; max-width: none; transform: translateX(-50%); }
+.compare-box .new { width: auto; }
+.compare-box .old { position: absolute; inset: 0; background: #000; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.compare-box .old img { width: auto; aspect-ratio: 4 / 3; image-rendering: pixelated; }
+.compare-box .line { position: absolute; top: 0; bottom: 0; left: var(--at); width: 4px; margin-left: -2px; background: #ff8000; pointer-events: none; }
+.compare-box .line::after { content: "\2039\2002\203A"; position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 3.2rem; height: 3.2rem; transform: translate(-50%, -50%); border-radius: 50%; background: #ff8000; color: #000; font-size: 1.6rem; font-weight: 700; line-height: 1; white-space: nowrap; }
+.compare-box input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.compare-box:has(input:focus-visible) { outline: 3px solid #ff8000; outline-offset: 3px; }
+.tag { position: absolute; bottom: 1rem; padding: .3rem .7rem; background: #000139; color: #fff; font-weight: 600; pointer-events: none; }
+.tag-old { left: 1rem; }
+.tag-new { right: 1rem; }
+
+.split { display: grid; gap: 2rem; align-items: center; }
+.shots { display: grid; gap: 1.5rem; }
+.shots img { display: block; width: 100%; height: auto; }
+.shots .px { width: 75%; aspect-ratio: 4 / 3; image-rendering: pixelated; }
+.reasons { display: grid; gap: 2rem; margin-top: 1.75rem; }
+.reasons > div { border-top: 4px solid #ff8000; padding-top: 1rem; }
+.next .reasons h3 { font-size: 1.3rem; }
+.band { background: #000139; color: #fff; padding: clamp(1.5rem, 5vw, 3.5rem); }
 .next .band h2 { color: #fff; }
-.band img { width: 100%; height: auto; }
 .band .btn { margin-top: .5rem; }
 
-@media (min-width: 768px) {
-  .features { grid-template-columns: 1fr 1fr; }
-  .numbers { grid-template-columns: repeat(4, 1fr); }
-}
-@media (min-width: 992px) {
-  .features { grid-template-columns: repeat(3, 1fr); }
-  .band { grid-template-columns: 1fr 1fr; gap: 3rem; }
-}
+@media (max-width: 640px) { .compare-box { aspect-ratio: 1; } }
+@media (min-width: 768px) { .reasons { grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; } }
+@media (min-width: 992px) { .split { grid-template-columns: 5fr 7fr; gap: 3.5rem; } }
