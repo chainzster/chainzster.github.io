@@ -78,14 +78,14 @@ footer .fine { color: #595a6e; font-size: .9rem; max-width: 80ch; }
 .next figure { margin: 0; }
 .next figcaption { color: #595a6e; margin-top: .75rem; }
 
-/* The original's 4:3 picture sits in the middle of the wide one, both at full height, so the two line up */
+/* The original's 320 x 256 picture sits in the middle of the wide one, both at full height, so the two line up */
 .next .compare { margin-top: 2.5rem; }
 .compare figcaption { text-align: center; text-wrap: balance; }
 .compare-box { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
 .compare-box img { position: absolute; top: 0; left: 50%; height: 100%; max-width: none; transform: translateX(-50%); }
 .compare-box .new { width: auto; }
 .compare-box .old { position: absolute; inset: 0; background: #000; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
-.compare-box .old img { width: auto; aspect-ratio: 4 / 3; image-rendering: pixelated; }
+.compare-box .old img { width: auto; aspect-ratio: 5 / 4; image-rendering: pixelated; }
 .compare-box .line { position: absolute; top: 0; bottom: 0; left: var(--at); width: 4px; margin-left: -2px; background: #ff8000; pointer-events: none; }
 .compare-box .line::after { content: "\2039\2002\203A"; position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 3.2rem; height: 3.2rem; transform: translate(-50%, -50%); border-radius: 50%; background: #ff8000; color: #000; font-size: 1.6rem; font-weight: 700; line-height: 1; white-space: nowrap; }
 .compare-box input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
@@ -97,7 +97,7 @@ footer .fine { color: #595a6e; font-size: .9rem; max-width: 80ch; }
 .split { display: grid; gap: 2rem; align-items: center; }
 .shots { display: grid; gap: 1.5rem; }
 .shots img { display: block; width: 100%; height: auto; }
-.shots .px { width: 75%; aspect-ratio: 4 / 3; image-rendering: pixelated; }
+.shots .px { width: 70.3%; aspect-ratio: 5 / 4; image-rendering: pixelated; }
 .reasons { display: grid; gap: 2rem; margin-top: 1.75rem; }
 .reasons > div { border-top: 4px solid #ff8000; padding-top: 1rem; }
 .next .reasons h3 { font-size: 1.3rem; }
