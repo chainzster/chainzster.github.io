@@ -1,0 +1,74 @@
+/*
+  For download.html and install.html, which are written by hand and not exported from Bootstrap Studio.
+  Before the next export, delete the Download page from the Bootstrap Studio project. Otherwise the export
+  puts the old one back over the new one.
+*/
+
+html { scroll-padding-top: 100px; }
+
+.next { padding: 130px 0 40px; color: #25263f; }
+.next h1, .next h2, .next h3 { color: #000139; font-weight: 700; text-wrap: balance; }
+.next h1 { font-size: clamp(2.2rem, 5vw, 3.25rem); line-height: 1.1; margin-bottom: 1.25rem; }
+.next h2 { font-size: 1.5rem; margin-bottom: .75rem; }
+.next h3 { font-size: 1.1rem; margin-bottom: .4rem; }
+.next p, .next li { max-width: 65ch; }
+.next a:not(.btn) { color: #000139; text-decoration: underline; text-underline-offset: .15em; }
+.next .btn { font-weight: 600; padding: .75rem 1.5rem; }
+.next :focus-visible { outline: 3px solid #ff8000; outline-offset: 3px; }
+.next section { margin-top: 4rem; }
+.navbar { background: #fff; }
+.navbar-brand img { height: 34px; }
+footer .fine { color: #595a6e; font-size: .9rem; max-width: 80ch; }
+
+/* Download */
+.top { display: grid; gap: 2rem; }
+.top img { width: 100%; height: auto; }
+
+.platforms { display: grid; gap: 1rem; }
+.next .platforms { margin-top: 2.5rem; }
+.platform { display: flex; flex-direction: column; border: 1px solid #c3c3d0; padding: 1.5rem; }
+.platform h2 { display: flex; align-items: center; gap: .7rem; margin: 0 0 .35rem; }
+.platform .btn { margin-top: .5rem; }
+.platform .size { color: #595a6e; font-size: .9rem; margin: .6rem 0 1rem; text-align: center; }
+.platform > a:last-child { text-align: center; }
+.platform.yours { border: 3px solid #000139; padding: calc(1.5rem - 2px); }
+.next .note { color: #595a6e; margin-top: 1rem; }
+
+.original { background: #000139; color: #fff; padding: clamp(1.5rem, 5vw, 3rem); }
+.next .original h2, .next .original h3 { color: #fff; }
+.next .original a:not(.btn) { color: #fff; }
+.pair { display: grid; gap: 1.5rem; }
+.original .pair { margin: 1.5rem 0; }
+.pair.plain { gap: 2.5rem; }
+.small-print { border-top: 1px solid #c3c3d0; padding-top: 2rem; }
+.small-print h2 { font-size: 1.1rem; }
+.next dl { margin: 1rem 0; }
+.next dt { font-weight: 600; }
+.next dd { margin: 0 0 .75rem; }
+.next code { color: #25263f; overflow-wrap: anywhere; }
+.small-print summary { cursor: pointer; color: #000139; }
+
+/* On phones and tablets. The Steam Deck has a touch screen too, but is wider. The script adds .handheld for iPads */
+.send { display: none; background: #ffe6cc; padding: 1.5rem; margin-top: 2rem; }
+.send h2 { font-size: 1.3rem; }
+.handheld .send { display: block; }
+@media (hover: none) and (pointer: coarse) and (max-width: 1100px) { .send { display: block; } }
+
+/* Install */
+.narrow { max-width: 780px; }
+.next .step { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; margin-right: .75rem; background: #ff8000; color: #000; font-size: 1.2rem; }
+.next #install details { border: 1px solid #c3c3d0; margin-top: .75rem; padding: 0 1.25rem; }
+#install summary { display: flex; align-items: center; gap: .7rem; padding: 1rem 0; font-size: 1.2rem; font-weight: 700; color: #000139; cursor: pointer; list-style: none; }
+#install summary::-webkit-details-marker { display: none; }
+#install summary::after { content: "+"; margin-left: auto; font-size: 1.6rem; line-height: 1; }
+#install details[open] summary::after { content: "\2212"; }
+.next li { margin-bottom: .6rem; }
+.next #problems h3 { margin-top: 1.5rem; }
+
+@media (min-width: 768px) {
+  .platforms { grid-template-columns: repeat(3, 1fr); }
+  .pair { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 992px) {
+  .top { grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; }
+}
