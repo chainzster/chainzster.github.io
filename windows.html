@@ -47,8 +47,9 @@
         <li><a href="#before-you-start">Before You Start</a></li>
         <li><a href="#download-the-files">1. Download the Files</a></li>
         <li><a href="#back-up-your-saves">2. Back Up Your Saves</a></li>
-        <li><a href="#unzip-jlr-next">3. Unzip JLR Next</a></li>
-        <li><a href="#open-it-and-load-the-game-files">4. Open It and Load the Game Files</a></li>
+        <li><a href="#install-jlr-next">3. Install JLR Next</a></li>
+        <li><a href="#add-the-original-game">4. Add the Original Game</a></li>
+        <li><a href="#automatic-updates">Automatic Updates</a></li>
         <li><a href="#quick-troubleshooting">Quick Troubleshooting</a></li>
       </ul>
     </aside>
@@ -57,10 +58,9 @@
         <h2>Quick Start</h2>
         <div class="prose">
           <ol>
-            <li>Download the JLR Next Windows zip from Patreon, and the original game zip (keep it zipped).</li>
-            <li>Right-click the JLR Next zip and choose <strong>Extract All...</strong>.</li>
-            <li>Run <code>JLR.exe</code>. If Windows warns you, choose <strong>More info</strong> → <strong>Run anyway</strong>.</li>
-            <li>On the main menu, choose <strong>Load Game Files</strong> and pick the original game zip.</li>
+            <li>Download the <a href="download.html">JLR Next Windows installer</a>, and your copy of the original game (keep it zipped, in <code>Downloads</code>).</li>
+            <li>Run the installer. If Windows warns you, choose <strong>More info</strong> → <strong>Run anyway</strong>.</li>
+            <li>JLR opens, finds the original game and sets it up.</li>
           </ol>
           <p>The detailed steps are below.</p>
         </div>
@@ -78,8 +78,8 @@
         <h2>1. Download the Files</h2>
         <div class="prose">
           <ol>
-            <li>Go to <a href="https://www.patreon.com/JLR">https://www.patreon.com/JLR</a> and download the JLR Next Windows zip (<code>JLR-Next-&lt;version&gt;-Windows.zip</code>).</li>
-            <li>Download the original <em>Jonah Lomu Rugby</em> game files from <a href="https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip">https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip</a> (or use your own copy) — <strong>do not unzip this file!</strong> Leave it somewhere easy to find like <code>Downloads</code>.</li>
+            <li>Go to the <a href="download.html">download page</a> and download the JLR Next Windows installer (<code>JLR-Next-0.14-Windows-Setup.exe</code>).</li>
+            <li>Download the original <em>Jonah Lomu Rugby</em> from <a href="https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip">archive.org</a> (or use your own DOS copy or European PlayStation disc image) — <strong>do not unzip this file!</strong> Leave it in <code>Downloads</code>, where JLR looks for it.</li>
           </ol>
         </div>
       </section>
@@ -91,43 +91,49 @@
             <div class="path">%USERPROFILE%\AppData\LocalLow\Just Love Rugby Limited\JLR
             </div></li>
             <li>Copy the <code>Saves</code> folder somewhere safe (such as your <code>Desktop</code> or <code>Documents</code> folder).</li>
+            <li>If you had JLR 0.13 in a folder, you can delete that folder once the new version is working.</li>
           </ol>
         </div>
       </section>
-      <section id="unzip-jlr-next" class="step">
-        <h2>3. Unzip JLR Next</h2>
+      <section id="install-jlr-next" class="step">
+        <h2>3. Install JLR Next</h2>
         <div class="prose">
           <ol>
-            <li>Right-click the JLR Next zip file and choose <strong>Extract All...</strong>.</li>
-            <li>Extract it somewhere you will keep it, such as a <code>Games</code> folder. Run the game from the extracted folder, not from inside the zip.</li>
-          </ol>
-        </div>
-      </section>
-      <section id="open-it-and-load-the-game-files" class="step">
-        <h2>4. Open It and Load the Game Files</h2>
-        <div class="prose">
-          <ol>
-            <li>Open the extracted folder and double-click <code>JLR.exe</code>.</li>
+            <li>Double-click <code>JLR-Next-0.14-Windows-Setup.exe</code>.</li>
             <li>If Windows says it "protected your PC", choose <strong>More info</strong> → <strong>Run anyway</strong>. It says this because the app isn't signed.</li>
-            <li>On the start screen, press the confirm button or click to start. The first time, the game asks whether to share anonymous analytics; either answer is fine.</li>
-            <li><strong>Load your original game files (one-time setup):</strong>
-            <ul>
-              <li>Until you do, the game modes are disabled.</li>
-              <li>Select <strong>Load Game Files</strong>, browse to where you saved <code>Jonah_Lomu_Rugby_1998.zip</code> (still zipped!), and click <strong>Open</strong>.</li>
-              <li><strong>Wait about 10 seconds</strong> — it can take a moment to load.</li>
-              <li>Once loaded, <strong>Load Game Files</strong> will disappear and the game modes will unlock.</li>
-            </ul></li>
-            <li><strong>You're all set!</strong> You only need to load the game files once.</li>
+            <li>JLR installs, adds Start menu and desktop shortcuts, and opens by itself. You don't need to be an administrator.</li>
           </ol>
+        </div>
+      </section>
+      <section id="add-the-original-game" class="step">
+        <h2>4. Add the Original Game</h2>
+        <div class="prose">
+          <ol>
+            <li>On the start screen, press the confirm button or click to start. The first time, the game asks whether to share anonymous analytics; either answer is fine.</li>
+            <li><strong>Add the original game (one-time setup):</strong>
+            <ul>
+              <li>If your copy is in <code>Downloads</code>, JLR finds it and sets it up by itself.</li>
+              <li>If it doesn't, choose <strong>Add Content</strong>, then <strong>Add a file</strong>, and pick <code>Jonah_Lomu_Rugby_1998.zip</code> (still zipped!) or your European PlayStation disc image.</li>
+              <li>The 1995 teams are there straight away. You can use the menus without the original game, but matches need it.</li>
+            </ul></li>
+            <li>For the sharp, widescreen picture, go to <strong>Settings</strong>, then <strong>Presentation</strong>, and set <strong>Look</strong> to <strong>Enhanced</strong>.</li>
+            <li><strong>You're all set!</strong> You only need to add the original game once.</li>
+          </ol>
+        </div>
+      </section>
+      <section id="automatic-updates" class="plain">
+        <h2>Automatic Updates</h2>
+        <div class="prose">
+          <p>JLR updates itself. New versions download quietly while you play and install after you quit, so the next time you open JLR you're on the latest one. Your saves, edits, packs and game files are untouched.</p>
         </div>
       </section>
       <section id="quick-troubleshooting" class="plain">
         <h2>Quick Troubleshooting</h2>
         <div class="prose">
           <ul>
-            <li><strong>The game won't start:</strong> Make sure you extracted the whole zip, and keep <code>JLR.exe</code> in the folder with the other files.</li>
-            <li><strong>Your antivirus blocks it:</strong> Download it again only from the Patreon page above, then allow it in your antivirus app.</li>
-            <li><strong>Something seems stuck after loading the game files:</strong> Exit JLR Next completely and reopen it.</li>
+            <li><strong>Your antivirus blocks it:</strong> Download it again only from the <a href="download.html">download page</a>, then allow it in your antivirus app.</li>
+            <li><strong>It won't take your copy of the original game:</strong> JLR says why. <a href="install.html#problems">What each message means</a></li>
+            <li><strong>Something seems stuck after adding the original game:</strong> Exit JLR Next completely and reopen it.</li>
           </ul>
         </div>
       </section>
@@ -147,6 +153,7 @@
       <a href="https://www.reddit.com/user/jlrugbynz/">Reddit</a>
     </nav>
     <p>Copyright © Just Love Rugby Limited</p>
+    <p class="fine">JLR is a fan-made mod. It is not affiliated with World Rugby, any national rugby union, EA Sports, or any other rights holder. To play live matches you need to provide your own copy of the original Jonah Lomu Rugby game — these files are not included with JLR.</p>
   </footer>
 </body>
 </html>
