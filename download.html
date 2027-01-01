@@ -3,8 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jonah Lomu Rugby Download</title>
-  <meta name="description" content="Download JLR, the free Jonah Lomu Rugby mod for Windows, or join on Patreon for JLR Next on Windows, Mac and Steam Deck.">
+  <title>Download JLR, the free Jonah Lomu Rugby mod</title>
+  <meta name="description" content="Download JLR Next, the free Jonah Lomu Rugby mod for Windows, Apple Silicon Mac and Steam Deck. You need your own copy of the original 1997 game to play matches.">
+  <link rel="canonical" href="https://jlr.nz/download.html">
+  <meta property="og:title" content="Download JLR, the free Jonah Lomu Rugby mod">
+  <meta property="og:description" content="Download JLR Next, the free Jonah Lomu Rugby mod for Windows, Apple Silicon Mac and Steam Deck. You need your own copy of the original 1997 game to play matches.">
+  <meta property="og:url" content="https://jlr.nz/download.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jlr.nz/assets/img/share-jlr.jpg">
+  <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoGame",
+            "name": "JLR Next",
+            "url": "https://jlr.nz/download.html",
+            "softwareVersion": "0.14",
+            "operatingSystem": "Windows 10 or later, macOS (Apple Silicon), SteamOS",
+            "applicationCategory": "Game",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NZD" }
+        }
+    </script>
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/JLR16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/JLR32.png">
   <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
@@ -33,23 +51,92 @@
   </header>
   <main class="page">
     <div class="head">
-      <h1>Choose Your Download Option</h1>
-      <p>There are two ways to download.</p>
+      <h1>Download JLR</h1>
+      <p>JLR Next is free for Windows, Mac and Steam Deck. No sign-up, no login.</p>
+      <p>It's <i>Jonah Lomu Rugby</i> from 1997, running properly on today's computers. Play on your own, or with a mate on the couch. To play matches, you'll need <a href="#original">your own copy of the original game</a>.</p>
+      <div class="send">
+        <h2>JLR runs on a computer</h2>
+        <p>You can't play it on a phone or tablet. Send yourself this page and open it on your Windows PC, Mac or Steam Deck.</p>
+        <a class="btn" id="send" href="mailto:?subject=Download%20JLR&amp;body=Open%20this%20on%20your%20computer%3A%20https%3A%2F%2Fjlr.nz%2Fdownload.html">Send myself the link</a>
+      </div>
+    </div>
+    <!-- RELEASE DAY: every link, size and checksum on this page. Find "jlr-downloads", "000 MB" and "SHA256-". -->
+    <section aria-label="Downloads">
+      <div class="plats">
+        <article class="step" data-computer="windows">
+          <h2>Windows</h2>
+          <div class="prose">
+            <p>Windows 10 or later, 64-bit</p>
+            <p><a class="btn big" href="https://github.com/chainzster/jlr-downloads/releases/download/v0.14/JLR-Next-0.14-Windows-Setup.exe">Download<span class="sr"> for Windows</span></a></p>
+            <p class="soft">Version 0.14 · 000 MB</p>
+            <p><a href="windows.html">How to install it on Windows</a></p>
+          </div>
+        </article>
+        <article class="step" data-computer="mac">
+          <h2>Mac</h2>
+          <div class="prose">
+            <p>Apple Silicon only (M1 or later)</p>
+            <p><a class="btn big" href="https://github.com/chainzster/jlr-downloads/releases/download/v0.14/JLR-Next-0.14.dmg">Download<span class="sr"> for Mac</span></a></p>
+            <p class="soft">Version 0.14 · 000 MB</p>
+            <p><a href="mac.html">How to install it on a Mac</a></p>
+          </div>
+        </article>
+        <article class="step" data-computer="steam-deck">
+          <h2>Steam Deck</h2>
+          <div class="prose">
+            <p>SteamOS. No Proton needed</p>
+            <p><a class="btn big" href="https://github.com/chainzster/jlr-downloads/releases/download/v0.14/JLR-Next.AppImage">Download<span class="sr"> for Steam Deck</span></a></p>
+            <p class="soft">Version 0.14 · 000 MB</p>
+            <p><a href="steam-deck.html">How to install it on a Steam Deck</a></p>
+          </div>
+        </article>
+      </div>
+      <p class="soft after">It doesn't run on Intel Macs. JLR updates itself, so you only download it once.</p>
+    </section>
+    <section id="original" class="need">
+      <h2>You need the original game to play matches</h2>
+      <p>JLR is a mod, so it doesn't come with the 1997 game. Either version works on its own. Leave it in your Downloads folder, and JLR finds it and sets it up.</p>
+      <div class="spread two">
+        <section>
+          <h3>DOS version</h3>
+          <p>An archive that has the image of its CD, or the CD image itself. <a href="https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip">This one on archive.org</a> works. Don't unzip it.</p>
+        </section>
+        <section>
+          <h3>PlayStation disc</h3>
+          <p>An image of the disc. It has to be the European version, SLES-00377.</p>
+        </section>
+      </div>
+      <p>Without it, JLR still opens. You can create and edit players and teams, and simulate matches and a tournament with six teams I made up.</p>
+      <p><a href="install.html#original">How to add the original game</a></p>
+    </section>
+    <div class="spread two">
+      <section>
+        <h2>Want today's squads?</h2>
+        <p>The free game has the original 1995 teams, from your copy of the game. Player and Stadium Sponsor members on Patreon get a pack every month with current teams, players and tournaments. It loads into this same game.</p>
+        <p><a href="https://www.patreon.com/JLR">Get the pack on Patreon</a></p>
+      </section>
+      <section>
+        <h2>Already have JLR Next?</h2>
+        <p>From 0.14 on, it updates itself. If you have an older one, back up your saves, then install this version. If you play with current squads, add this month's pack too, or those teams won't be there.</p>
+        <p><a href="install.html#updating">How to update</a></p>
+      </section>
     </div>
     <div class="spread two">
       <section>
-        <h2>Early Access</h2>
-        <p>Get exclusive access to the latest features and updates.</p>
-        <p>Join on Patreon to support development and play JLR Next, the new version for Windows, Mac and Steam Deck.</p>
-        <p>How to install: <a href="windows.html">Windows</a> · <a href="mac.html">Mac</a> · <a href="steam-deck.html">Steam Deck</a></p>
-        <p><a class="btn big" href="https://www.patreon.com/bePatron?u=89221784">Become a Patron</a></p>
+        <h2>Previous versions</h2>
+        <p>JLR Alpha 33 is the original Windows mod. It has ended, so there won't be any more updates. <a href="https://www.patreon.com/JLR/posts/jlr-alpha-33-165996456">Get Alpha 33</a> or <a href="support.html#alpha">see how to install it</a>.</p>
       </section>
       <section>
-        <h2>Free</h2>
-        <p>Enjoy the free, public release of JLR Alpha 33 for Windows.</p>
-        <p>No signup required.</p>
-        <p>Clicking this button will take you to the download post for the most recent public release.</p>
-        <p><a class="btn big" href="https://www.patreon.com/JLR/posts/jlr-alpha-33-165996456">Download for free</a><small>Windows 64-bit</small></p>
+        <h2>Checksums (SHA-256)</h2>
+        <p>For checking that a download is the file I made.</p>
+        <dl class="sums">
+            <dt>JLR-Next-0.14-Windows-Setup.exe</dt>
+            <dd><code>SHA256-WINDOWS</code></dd>
+            <dt>JLR-Next-0.14.dmg</dt>
+            <dd><code>SHA256-MAC</code></dd>
+            <dt>JLR-Next.AppImage</dt>
+            <dd><code>SHA256-STEAM-DECK</code></dd>
+        </dl>
       </section>
     </div>
   </main>
@@ -67,6 +154,8 @@
       <a href="https://www.reddit.com/user/jlrugbynz/">Reddit</a>
     </nav>
     <p>Copyright © Just Love Rugby Limited</p>
+    <p class="fine">JLR is a fan-made mod. It is not affiliated with World Rugby, any national rugby union, EA Sports, or any other rights holder. To play live matches you need to provide your own copy of the original Jonah Lomu Rugby game — these files are not included with JLR.</p>
   </footer>
+  <script src="assets/js/computer.js"></script>
 </body>
 </html>
