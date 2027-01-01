@@ -90,6 +90,7 @@ aside a{color:var(--ink);text-decoration:none}aside a:hover{color:var(--blue);te
 .rel .prose>h3{margin-top:34px;font-size:26px}
 .rel .prose>h3+*{margin-top:8px}
 .rel img{margin:20px 0}
+.rel .icon{width:200px}
 
 .plat{display:flex;margin-top:24px}
 .plat a{border:2px solid var(--ink);padding:9px 18px;color:var(--ink);text-decoration:none;margin-left:-2px}
