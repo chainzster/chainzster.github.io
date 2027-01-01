@@ -1,18 +1,15 @@
 <!DOCTYPE html>
-<html data-bs-theme="light" lang="en">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>JLR History</title>
-    <meta name="description" content="Every JLR release since March 2023, with the new teams, tournaments, features and fixes added to the Jonah Lomu Rugby mod in each one.">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/JLR16.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/JLR32.png">
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Work+Sans&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/bs-theme-overrides.css">
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JLR History</title>
+  <meta name="description" content="Every JLR release since March 2023, with the new teams, tournaments, features and fixes added to the Jonah Lomu Rugby mod in each one.">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/JLR16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/JLR32.png">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-97ZLZ0GQJX"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -22,850 +19,711 @@
   gtag('config', 'G-97ZLZ0GQJX');
 </script>
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-md fixed-top navbar-shrink py-3 navbar-light" id="mainNav">
-        <div class="container"><a class="navbar-brand d-flex align-items-center" href="/"><span><img width="164" height="84" src="assets/img/JLR_Logo_Black.png" style="height: 34px;width: 164px;"></span></a><button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navcol-1"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navcol-1">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="history.html">History</a></li>
-                    <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul><a class="btn btn-primary shadow" role="button" href="download.html">Download</a>
-            </div>
+  <header class="top">
+    <a class="logo" href="/">
+    <img src="assets/img/JLR_Logo_Black.png" width="328" height="68" alt="JLR"></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="history.html" aria-current="page">History</a>
+      <details>
+        <summary>Install</summary>
+        <div>
+          <a href="windows.html">Windows</a>
+          <a href="mac.html">Mac</a>
+          <a href="steam-deck.html">Steam Deck</a>
         </div>
+      </details>
+      <a href="support.html">Support</a>
+      <a href="contact.html">Contact</a>
     </nav>
-    <section>
-        <div class="container py-4 py-xl-5">
-            <div class="row" style="margin-top: 67px;">
-                <div class="col-md-8 col-xl-6 text-center mx-auto">
-                    <h2 class="display-6 fw-bold mb-4">Version H<strong>istory</strong></h2>
-                    <p class="text-muted">All the details about the JLR mod updates.</p>
-                </div>
-            </div>
-            <div class="row gy-4 row-cols-1">
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-flag">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9z"></path>
-                                        <path d="M5 21v-7"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 34</h4>
-                                <p class="text-muted">November 1, 2026 by Chris</p>
-                                <p>We are now handing out team flags at the match.</p><img class="img-fluid mt-2" src="assets/img/flags.webp" alt="Nations Championship" style="margin-bottom: 30px;">
-                                <p>They are handing out team flags at the gates before kickoff.</p><img class="img-fluid mt-2" src="assets/img/flags2.webp" alt="Nations Championship" style="margin-bottom: 30px;">
-                                <h4><strong>Custom Crowd Flags</strong></h4>
-                                <ul>
-                                    <li>The crowd in the stadium can now wave a custom flag instead of defaulting to the flag of the team's country.</li>
-                                    <li>Any team with a logo gets that logo as an animated crowd flag.</li>
-                                    <li>Teams without a logo get the standard crowd flag back</li>
-                                    <li>Loads the same way the team logo already does, so a team you customise yourself gets its own crowd flag automatically.</li>
-                                </ul>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Updated Team Ratings and Squads</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">Ratings and squads have been refreshed for every team across various competitions. I have updated the line-ups for </span><strong><span style="color: rgb(0, 0, 0);">49 teams</span></strong><span style="color: rgb(0, 0, 0);">.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">In doing this, I've added over </span><strong><span style="color: rgb(0, 0, 0);">66 new players</span></strong><span style="color: rgb(0, 0, 0);"> to the game! Each new player has been built out with a full attribute profile, including:</span></p>
-                                <ul>
-                                    <li><span style="color: inherit;">Height and weight.</span></li>
-                                    <li><span style="color: inherit;">Skin and hair colour.</span></li>
-                                    <li><span style="color: inherit;">Skill ratings, determined by their team's overall rating and their position.</span></li>
-                                </ul>
-                                <h4><strong>Minor changes</strong></h4>
-                                <ul>
-                                    <li>Players who are listed at more than one position across their teams now have a blended stat profile: two-thirds from their home position, the rest shared across the other positions.&nbsp;</li>
-                                    <li>I changed how the players stats are calculated so the game starts up faster.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-directions">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M12 21v-4"></path>
-                                        <path d="M12 13v-4"></path>
-                                        <path d="M12 5v-2"></path>
-                                        <path d="M10 21h4"></path>
-                                        <path d="M8 5v4h11l2 -2l-2 -2z"></path>
-                                        <path d="M14 13v4h-8l-2 -2l2 -2z"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 33</h4>
-                                <p class="text-muted">August 7, 2026 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">Rugby's greatest rivalry is starting.</span></p><img class="img-fluid mt-2" src="assets/img/Screenshot%202026-08-07%20185458.webp" alt="Rugby's Greatest Rivalry" style="margin-bottom: 30px;">
-                                <h4><strong><span style="color: rgb(0, 0, 0);">New Tour: 2026 New Zealand Tour of South Africa</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">An eight-match tour promoted as "Rugby's Greatest Rivalry", the return of traditional All Blacks tours to South Africa for the first time since professional rugby ended the touring format in 1996.</span></p>
-                                <ul>
-                                    <li><span style="color: inherit;">Stormers v New Zealand</span></li>
-                                    <li><span style="color: inherit;">Sharks v New Zealand</span></li>
-                                    <li><span style="color: inherit;">Bulls v New Zealand</span></li>
-                                    <li><span style="color: inherit;">South Africa v New Zealand - 1st Test</span></li>
-                                    <li><span style="color: inherit;">Lions v New Zealand</span></li>
-                                    <li><span style="color: inherit;">South Africa v New Zealand - 2nd Test</span></li>
-                                    <li><span style="color: inherit;">South Africa v New Zealand - 3rd Test</span></li>
-                                    <li><span style="color: inherit;">South Africa v New Zealand - 4th Test</span></li>
-                                </ul>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Tour Select Screen</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">The 2025 B&amp;I Lions Tour of Australia remains playable. A new tour select screen lets you choose which tour to play before starting.</span></p>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Updated Team Ratings and Squads</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">Ratings and squads have been refreshed for every team across various competitions. I have updated the line-ups for </span><strong><span style="color: rgb(0, 0, 0);">28 teams</span></strong><span style="color: rgb(0, 0, 0);">.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">In doing this, I've added over </span><strong><span style="color: rgb(0, 0, 0);">75 new players</span></strong><span style="color: rgb(0, 0, 0);"> to the game! Each new player has been built out with a full attribute profile, including:</span></p>
-                                <ul>
-                                    <li><span style="color: inherit;">Height and weight.</span></li>
-                                    <li><span style="color: inherit;">Skin and hair colour.</span></li>
-                                    <li><span style="color: inherit;">Skill ratings, determined by their team's overall rating and their position.</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-trophy">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M8 21l8 0"></path>
-                                        <path d="M12 17l0 4"></path>
-                                        <path d="M7 4l10 0"></path>
-                                        <path d="M17 4v8a5 5 0 0 1 -10 0v-8"></path>
-                                        <path d="M5 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path>
-                                        <path d="M19 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 32</h4>
-                                <p class="text-muted">July 4, 2026 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">Who's excited for the Nations Championship?</span><br><span style="color: rgb(0, 0, 0);">This month's release brings the biggest new international tournament in years, plus an update to teams and players.</span></p><img class="img-fluid mt-2" src="assets/img/Nations%20Championship.webp" alt="Nations Championship" style="margin-bottom: 30px;">
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Nations Championship 🏆</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">The headline feature for Alpha 32 is the brand-new 2026 Nations Championship. Designed to bring a connected, competitive narrative to the standard international test windows, the tournament sees the best of the Northern and Southern Hemispheres go head-to-head. I have fully implemented the 12-team tournament format:</span></p>
-                                <ul>
-                                    <li><strong><span style="color: inherit;">Two Conferences:</span></strong><span style="color: inherit;"> Play as any of the 12 teams, divided into the European Conference and the SANZAAR &amp; Pacific Conference.</span></li>
-                                    <li><strong><span style="color: inherit;">Full Schedule:</span></strong><span style="color: inherit;"> Play the three July window matches (hosted in the South) and the three November window matches (hosted in the North).</span></li>
-                                    <li><strong><span style="color: inherit;">The Finals Weekend:</span></strong><span style="color: inherit;"> Battle your way to the top of your conference to qualify for the Grand Final to crown the champion. </span><br><br><span style="color: inherit;">You can find the Nations Championship under Tournaments &gt; Global.</span></li>
-                                </ul>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Updated Team Ratings and Squads</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">Ratings and squads have been refreshed for every team across various competitions. I have updated the line-ups for </span><strong><span style="color: rgb(0, 0, 0);">25 teams</span></strong><span style="color: rgb(0, 0, 0);">.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">In doing this, I've added over </span><strong><span style="color: rgb(0, 0, 0);">30 new players</span></strong><span style="color: rgb(0, 0, 0);"> to the game! Each new player has been built out with a full attribute profile, including:</span></p>
-                                <ul>
-                                    <li><span style="color: inherit;">Height and weight.</span></li>
-                                    <li><span style="color: inherit;">Skin and hair colour.</span></li>
-                                    <li><span style="color: inherit;">Skill ratings, determined by their team's overall rating and their position.</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-shirt">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M15 4l6 2v5h-3v8a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1v-8h-3v-5l6 -2a3 3 0 0 0 6 0"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 31</h4>
-                                <p class="text-muted">May 1, 2026 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">We've overhauled ratings and squads across all Super Rugby and NPC teams, added over 50 new players to their squads, and recalibrated the top 100 to reflect the best players competing today.</span></p>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Updated team ratings and squads</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">Ratings and squads have been refreshed for every team across both competitions:</span></p>
-                                <ul>
-                                    <li><span style="color: inherit;">Super Rugby: </span><strong><span style="color: inherit;">11 teams</span></strong></li>
-                                    <li><span style="color: inherit;">NPC: </span><strong><span style="color: inherit;">14 teams</span></strong></li>
-                                </ul>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">50+ new players added</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">Each new player has been built out with a full attribute profile:</span></p>
-                                <ul>
-                                    <li><span style="color: inherit;">Height and weight</span></li>
-                                    <li><span style="color: inherit;">Skin and hair colour</span></li>
-                                    <li><span style="color: inherit;">Skill ratings based on team overall rating and position</span></li>
-                                </ul>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Top 100 recalibrated</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">The top 100 player rankings have been recalibrated from the ground up to better represent the best players in the game today, not just historical standing. This applies across all players and competitions.</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-time-duration-30">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 10.5v3a1.5 1.5 0 0 0 3 0v-3a1.5 1.5 0 0 0 -3 0z"></path>
-                                        <path d="M8 9h1.5a1.5 1.5 0 0 1 0 3h-.5h.5a1.5 1.5 0 0 1 0 3h-1.5"></path>
-                                        <path d="M3 12v.01"></path>
-                                        <path d="M7.5 4.2v.01"></path>
-                                        <path d="M7.5 19.8v.01"></path>
-                                        <path d="M4.2 16.5v.01"></path>
-                                        <path d="M4.2 7.5v.01"></path>
-                                        <path d="M12 21a9 9 0 0 0 0 -18"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 30</h4>
-                                <p class="text-muted">March 4, 2026 by Chris</p>
-                                <p>This release is all about keeping the game current. Updated ratings across international, URC, Premiership and Top 14 teams, plus a heap of new players added to their squads.</p>
-                                <h4><br><strong>Updated Team Ratings</strong></h4>
-                                <p>I've refreshed the ratings for all teams across the following competitions:</p>
-                                <ul>
-                                    <li>International</li>
-                                    <li>URC</li>
-                                    <li>English Premiership</li>
-                                    <li>Top 14</li>
-                                </ul>
-                                <h4><br><strong>New Players</strong></h4>
-                                <p>In doing this, I've added over 200 new players to the game!<br><br>Each new player includes:</p>
-                                <ul>
-                                    <li>Height and weight.</li>
-                                    <li>Skin and hair colour.</li>
-                                    <li>Skill ratings, determined by their team's overall rating and their position.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-29-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 15a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-6a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 29</h4>
-                                <p class="text-muted">January 9, 2026 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">This month's release is the biggest jersey update ever.</span><br><span style="color: rgb(0, 0, 0);">I've refreshed the kits for 73 teams while preserving their older kits, plus added a few new teams and updated some tournaments.</span></p><img class="img-fluid mt-2" src="assets/img/NRB%20v%20USM.webp" alt="Newcastle Red Bulls v US Montauban" style="margin-bottom: 30px;">
-                                <h4><strong>Jersey Overhaul</strong></h4>
-                                <p>A massive update to team kits across the board:</p>
-                                <ul>
-                                    <li>Updated jerseys for 73 teams across all competitions</li>
-                                    <li>All teams now have both their new 2025/26 kits AND their previous designs</li>
-                                    <li>Home and away options preserved for every team</li>
-                                </ul>
-                                <h4><strong>New Team</strong></h4>
-                                <p>US Montauban joins the Top 14! They were promoted from Pro D2.</p>
-                                <ul>
-                                    <li>Full home and away kit</li>
-                                    <li>Complete player roster</li>
-                                    <li>Added to the Top 14 tournament</li>
-                                    <li>Vannes remains in the game and is available in Friendlies</li>
-                                </ul>
-                                <h4><strong>Team Changes</strong></h4>
-                                <p>Newcastle Falcons → Newcastle Red Bulls<br>Updated name, logo and kit to reflect the club's new owners and branding.</p>
-                                <h4><strong>Tournament Updates</strong></h4>
-                                <p>Updated two major competitions to reflect the current rugby landscape:</p>
-                                <ul>
-                                    <li><strong><span style="color: inherit;">Top 14</span></strong><span style="color: inherit;">: Now includes US Montauban</span></li>
-                                    <li><strong><span style="color: inherit;">English Premiership</span></strong><span style="color: inherit;">: Updated with Newcastle Red Bulls</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-28-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M16 12h-1a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 28</h4>
-                                <p class="text-muted">November 1, 2025 by Chris</p>
-                                <p>This month's release is a small change I've been wanting to add for a while, and is another step towards full customisation.<br>You can now change the colour of the player selector and kicking arrow.</p><img class="img-fluid" src="assets/img/Arrow%20comparison.webp" alt="Arrow Comparison">
-                                <h4><br><strong>Player Selector &amp; Kicking Arrow Colours</strong></h4>
-                                <p>You can now change the colour of the player selector and kicking arrow.</p>
-                                <ul>
-                                    <li>Player 1 and player 2 colours are customisable. The CPU will remain white.</li>
-                                    <li>I also updated the sprite to be more like the PlayStation version of the game and made the default colours like the PlayStation version too.</li>
-                                    <li>Change the colours in the settings page.</li>
-                                    <li>The game has a limited colour palette so the colour may not be exactly as selected, but will select the closest possible.</li>
-                                </ul>
-                                <h4><br><strong>Settings Refactor</strong></h4>
-                                <ul>
-                                    <li>Speaking of settings, I have also added the remaining settings from the original game. I.e. the ability to toggle replays on and off, toggle commentary and sound off too.</li>
-                                    <li>By adding all these extra settings we now have too many settings for one screen, so I've split them into Match Settings and System Settings.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-27-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 8h4l-2 8"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 27</h4>
-                                <p class="text-muted">September 1, 2025 by Chris</p>
-                                <p>In the original game there was no difficulty setting.<br>For Friendlies, Classic Matches, World Cup and Territories Cup there was definitely no difficulty setting. For custom knock out tournaments they had one, but all it did was add higher rated teams to the tournament.<br>This is also how we currently get a tougher challenge in JLR, by playing as a weaker team, or going up against highly rated teams.<br>But what if you wanted to still use your beloved club team and still be challenged, or what if you are from a lower tier country and want to compete better in the World Cup?<br><br>I've introduced a difficulty system to JLR:</p>
-                                <ul>
-                                    <li>Easy: Boosts your teams stats by 10% while decreasing the CPU stats by 10%.</li>
-                                    <li>Normal: Keeps it as it was.</li>
-                                    <li>Hard: Boosts the CPU players while nerfing yours.</li>
-                                </ul>
-                                <p>I've also had feedback, from people who are new to the game, that it plays very fast. This is what most of us like about the game, but for newcomers, it can be quite a steep learning curve.<br>So I've also added a beginner difficulty level.<br>Beginner is the same as Easy in terms of player stats, but it also slows the game down.<br>This level is not for most of us, but it can be useful for those getting started.<br>The difficulty system only applies to Player vs CPU matches. Player vs Player games remain unaffected to ensure fair competition.<br>Access the difficulty settings in the normal settings screen accessible from the main menu or just before starting a match.</p><img class="img-fluid mt-2" src="assets/img/Difficulty.png" alt="Vannes" style="margin: 8px 0px 30px;">
-                                <h4><strong>Details</strong></h4>
-                                <p><br>Difficulty settings apply to tournaments and classic matches too. However, they do not apply when using the original teams as they are already loaded into the game.<br>So anyone hoping to be at the final classic match on Easy, sorry.<br>The difficulty setting doesn't change the stats when playing local multiplayer against another person. But the slow down does apply if you have it set to Beginner.<br><br></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-26-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M18 9a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-3"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 26</h4>
-                                <p class="text-muted">July 1, 2025 by Chris</p>
-                                <p>The British &amp; Irish Lions have been making the journey south for over a century, bringing together the best players from four nations under one jersey. The 2025 tour of Australia has started and there's genuine excitement building across the countries involved. This tour is different with the addition of an ANZAC team and an Indigenous/Pasifika team both honouring important heritage and adding depth to the competition. Let's play!<br><br></p><img class="img-fluid" src="assets/img/b&i%20lions%20aus.webp" alt="Pitches">
-                                <h4><br><strong>2025 British &amp; Irish Lions Tour of Australia</strong></h4>
-                                <p>A complete tour featuring 9 matches across Australia.<br>Tour matches include:</p>
-                                <ul>
-                                    <li>vs Western Force</li>
-                                    <li>vs Queensland Reds</li>
-                                    <li>vs NSW Waratahs</li>
-                                    <li>vs ACT Brumbies</li>
-                                    <li>vs ANZAC XV</li>
-                                    <li>vs Australia – First Test</li>
-                                    <li>vs First Nations and Pasifika XV</li>
-                                    <li>vs Australia – Second Test</li>
-                                    <li>vs Australia – Third Test</li>
-                                </ul>
-                                <h4><br><strong>New Teams Added</strong></h4>
-                                <ul>
-                                    <li>ANZAC XV - Players from both Australia and New Zealand</li>
-                                    <li>First Nations &amp; Pasifika XV - Celebrating indigenous rugby heritage</li>
-                                </ul>
-                                <p>Both teams come with home and away jerseys.<br>The teams are yet to be announced, so I have selected my own. I'll update these once they have been announced.</p>
-                                <h4><br><strong>Lions Squad Management</strong></h4>
-                                <p>Updated the Lions selection screen to only allow selection of players in the 2025 squad only.</p>
-                                <h4><br><strong>Player Ratings</strong></h4>
-                                <p>Updated player ratings across the board to reflect current form and performances.</p>
-                                <h4><br><strong>Bug Fixes</strong></h4>
-                                <p>Fixed a bug that meant a custom team or edited team couldn't be deleted or reset.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-25-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 15a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-3v-4h4"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 25</h4>
-                                <p class="text-muted">May 1, 2025 by Chris</p>
-                                <p><br><span style="color: rgb(37, 37, 37);">This month's release adds lots of new players, a new team and a new playoff format.</span></p>
-                                <h4><strong><span style="color: rgb(37, 37, 37);">Updated Teams</span></strong></h4>
-                                <p><span style="color: rgb(37, 37, 37);">I have updated the line-ups of all </span><strong><span style="color: rgb(37, 37, 37);">87 </span></strong><span style="color: rgb(37, 37, 37);">international and club teams.</span></p>
-                                <ul>
-                                    <li><span style="color: rgb(37, 37, 37);">International</span></li>
-                                    <li><span style="color: rgb(37, 37, 37);">URC</span></li>
-                                    <li><span style="color: rgb(37, 37, 37);">Top 14</span></li>
-                                    <li><span style="color: rgb(37, 37, 37);">Super Rugby</span></li>
-                                    <li><span style="color: rgb(37, 37, 37);">NPC</span></li>
-                                </ul>
-                                <p><span style="color: rgb(37, 37, 37);">In doing this, I've added over </span><strong><span style="color: rgb(37, 37, 37);">300</span></strong><span style="color: rgb(37, 37, 37);"> new players to the game!</span><br><br><br></p><img class="img-fluid mt-2" src="assets/img/Screenshot%202025-05-01%20125445.webp" alt="Vannes" style="margin: 8px 0px 30px;">
-                                <h4><strong><span style="color: rgb(37, 37, 37);">New Team - Vannes</span></strong></h4>
-                                <p><span style="color: rgb(37, 37, 37);">Rugby Club Vannes is now part of the Top 14 after gaining promotion last year. I've added them to the game and the Top 14 tournament.</span><br><br><br></p>
-                                <h4><strong><span style="color: rgb(37, 37, 37);">Super Rugby</span></strong></h4>
-                                <p><span style="color: rgb(37, 37, 37);">Sadly Melbourne Rebels went under last year, so I have removed them from Super Rugby Pacific. Don't worry though, I've still kept them in the game so you can use them in friendlies if you want.</span></p>
-                                <p><span style="color: rgb(37, 37, 37);">I have also updated the Super Rugby playoff system. It is now only 6 teams and is much more complicated than other playoff formats with rankings and a "Lucky Loser" concept determining the semi finals.</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-24-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 8v3a1 1 0 0 0 1 1h3"></path>
-                                        <path d="M18 8v8"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 24</h4>
-                                <p class="text-muted">March 1, 2025 by Chris</p>
-                                <p>This update expands customisation with new field types and additional field markings.</p><img class="img-fluid" src="assets/img/Pitches-1.webp" alt="Pitches">
-                                <h4><strong><span style="color: rgb(0, 0, 0);">New Features:</span></strong></h4>
-                                <ul>
-                                    <li>Expanded Field Types: Choose from Checkered, Vertical Stripes, Horizontal Stripes, and Diamond field designs.</li>
-                                    <li>Weather-Dependent Fields: Field appearance adapts to conditions—Normal, Muddy, or Icy, exactly like the original game.</li>
-                                    <li>Additional Field Markings: Customise your pitch with Classic, Modern, Modern with Numbers, Minimal, or Rugby League markings.</li>
-                                    <li>All new field types and markings can be selected in Settings, giving players full control over their preferred stadium look.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-23-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M13 8h2.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-1.5h1.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-2.5"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 23</h4>
-                                <p class="text-muted">January 1, 2025 by Chris</p>
-                                <p>This release focuses on creative control and simplifying the customisation process.</p><img class="img-fluid mt-2" src="assets/img/edit_logo.webp" alt="Edit Logo" style="margin: 8px 0px 30px;">
-                                <h4><strong>New Features</strong></h4>
-                                <ul>
-                                    <li>Implemented window mode functionality with allowing you to toggle between windowed and full-screen mode</li>
-                                    <li>Added team logo customisation feature<br>
-                                        <ul>
-                                            <li>Logos display across menu and in-game interfaces</li>
-                                            <li>In-game preview system implements limited color palette to accurately reflect final appearance</li>
-                                        </ul>
-                                    </li>
-                                </ul>
-                                <h4><strong>Player Management</strong></h4>
-                                <ul>
-                                    <li>Added the ability to select your teams goalkicker on the player selection screen</li>
-                                    <li>Expanded player selection pool to include players from all countries, removing previous team nationality restrictions</li>
-                                </ul>
-                                <h4><strong>Updates</strong></h4>
-                                <ul>
-                                    <li>Champions Cup 2024-25<br>
-                                        <ul>
-                                            <li>Updated the teams and pools for this year's competition.</li>
-                                            <li>Reduced the round robin games to 4 games (In real life teams do not play against teams from their local competition)</li>
-                                        </ul>
-                                    </li>
-                                </ul>
-                                <h4><strong>Bug Fixes</strong></h4>
-                                <ul>
-                                    <li>Resolved various crashes</li>
-                                    <li>Made the generation of random IDs for a new Team more random to avoid clashes.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-22-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 22</h4>
-                                <p class="text-muted">December 1, 2024 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">We are almost at our destination of full team customisation!</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">This release introduces the ability to create new players and teams.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">Now, you’re not limited to just editing existing players and teams—you can build entirely new lineups.</span></p><img class="img-fluid" src="assets/img/Customise.webp" alt="Customise">
-                                <p><span style="color: rgb(0, 0, 0);">Create your own local club team including all your mates, create a fantasy team or simply add yourself to your favourite club or national team.</span></p>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">New Features:</span></strong></h4>
-                                <ul>
-                                    <li><span style="color: rgb(0, 0, 0);">New Player Creation: You can now create brand-new players. The player is saved to your saves folder in a simple json format and can be copied between PCs or versions.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">New Team Creation: Build your own team from the ground up.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">Each team has a unique ID and is saved to your saves folder in a simple json format and can be copied between PCs or versions.</span></li>
-                                </ul>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Updates:</span></strong></h4>
-                                <ul>
-                                    <li><span style="color: rgb(0, 0, 0);">Teams: Updated International team ratings following the latest Test matches.</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-21-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M15 10l2 -2v8"></path>
-                                        <path d="M7 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 21</h4>
-                                <p class="text-muted">November 1, 2024 by Chris</p>
-                                <p>Customisation keeps getting better. This month I'm adding the ability to edit players.</p><img class="img-fluid mt-2" src="assets/img/Ardie%20Savea.webp" alt="Edit Ardie Savea" style="margin: 8px 0px 30px;">
-                                <h4><strong>Player Customisation</strong></h4>
-                                <p>Edit any regular player in the game</p>
-                                <ul>
-                                    <li>Modify core attributes<br>
-                                        <ul>
-                                            <li>Country of origin: Affects international eligibility</li>
-                                            <li>Primary position: Influences specific ratings</li>
-                                            <li>Overall player rating</li>
-                                            <li>Physical characteristics<ul>
-                                                    <li>Height</li>
-                                                    <li>Weight</li>
-                                                </ul>
-                                            </li>
-                                            <li>Appearance<ul>
-                                                    <li>Skin colour</li>
-                                                    <li>Hair colour</li>
-                                                </ul>
-                                            </li>
-                                        </ul>
-                                    </li>
-                                    <li>Changes saved to json files and can be edited outside of the game.</li>
-                                    <li>Edits preserved between sessions</li>
-                                    <li>Ratings update based on position changes</li>
-                                    <li>Changes saved to json files and can be edited outside of the game.</li>
-                                    <li>Compatible with previous customisation features</li>
-                                    <li>Edits exportable between game versions</li>
-                                    <li>Changes reflect immediately in-game</li>
-                                </ul>
-                                <p>This update builds on our previous customization features (team selection, kit editing) to give you even more control over your rugby experience. All player edits are saved alongside your team customisations in the Saves folder.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-20-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M14 10v4a2 2 0 1 0 4 0v-4a2 2 0 1 0 -4 0z"></path>
-                                        <path d="M6 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 20</h4>
-                                <p class="text-muted">October 1, 2024 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">Our march towards full team customisation continues. This months release let's you change the players in any team. I also now show player rating information to allow you to make more informed decisions.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">This feature was requested by patron François. Thanks!</span></p><img class="img-fluid" src="assets/img/Sto%20select.webp" alt="Stormers">
-                                <h4><span style="color: var(--global-content-regular-default);">Select Players ✅</span></h4>
-                                <ul>
-                                    <li><span style="color: rgb(0, 0, 0);">You can select different players to be in any regular team. (A regular team is one that was not in the original game or a historical or fantasy team.)</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">Edits are saved in the Saves folder and can be moved to new releases or edited outside of the game.</span></li>
-                                </ul><img class="img-fluid" src="assets/img/Aus%20select.webp" alt="Australia">
-                                <h4><span style="color: var(--global-content-regular-default);">Player Ratings 💯</span></h4>
-                                <ul>
-                                    <li><span style="color: rgb(0, 0, 0);">The player selection and switch screens now show overall player ratings, height, weight and one key stat.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">The key stat shown is what is key for their position e.g. strength rating for Props, Halfbacks their pass and so on.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">A player's overall rating will change if you change their position.</span></li>
-                                </ul><img class="img-fluid" src="assets/img/Ben%20select.webp" alt="Benneton">
-                                <h4 style="margin-top: 27px;"><span style="color: var(--global-content-regular-default);">Special Note</span></h4>
-                                <p><span style="color: rgb(0, 0, 0);">As you know player ratings are both contentious and very subjective, it is almost impossible to manually assign ratings to over a thousand players (this is my side gig!). This means there will definitely be player ratings you disagree with, I am open to constructive feedback however, and will consider modifying ratings for the next release.</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-19-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 15a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-6a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 19</h4>
-                                <p class="text-muted">September 1, 2024 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">We are continuing our journey towards customisable teams in JLR. This release brings the ability to create and edit the team kits!</span></p>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Kit Customisation</span></strong></h4>
-                                <ul>
-                                    <li><span style="color: rgb(0, 0, 0);">Change the colours of any part of the jersey, shorts or socks that the game supports.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">Use the colour picker or hex code to get the exact colours you want.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">Add as many kits as you like to each team.</span></li>
-                                    <li><span style="color: rgb(0, 0, 0);">Edits are saved in a simple json format which allows you to edit them outside of the game too.</span></li>
-                                </ul><img class="img-fluid mt-2" src="assets/img/edit_kit.webp" alt="Select Scotland" style="margin: 8px 0px 30px;">
-                                <h4><strong>Player&nbsp;<span style="color: rgb(0, 0, 0);">Pacific Nations Cup</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">The new Pacific Nations Cup format was launched this month. They now have 2 pools of 3 and come together for a semi final and final. This has been added to the mod. Find it under Tournaments &gt; Global.</span></p>
-                                <ul>
-                                    <li><span style="color: rgb(0, 0, 0);">Pool A</span>
-                                        <ul>
-                                            <li><span style="color: rgb(0, 0, 0);">Fiji</span></li>
-                                            <li><span style="color: rgb(0, 0, 0);">Samoa</span></li>
-                                            <li><span style="color: rgb(0, 0, 0);">Tonga</span></li>
-                                        </ul>
-                                    </li>
-                                    <li><span style="color: rgb(0, 0, 0);">Pool B</span>
-                                        <ul>
-                                            <li><span style="color: rgb(0, 0, 0);">Canada</span></li>
-                                            <li><span style="color: rgb(0, 0, 0);">Japan</span></li>
-                                            <li><span style="color: rgb(0, 0, 0);">USA</span></li>
-                                        </ul>
-                                    </li>
-                                    <li><span style="color: rgb(0, 0, 0);">Playoffs</span>
-                                        <ul>
-                                            <li><span style="color: rgb(0, 0, 0);">Semi final</span></li>
-                                            <li><span style="color: rgb(0, 0, 0);">Final</span></li>
-                                        </ul>
-                                    </li>
-                                </ul>
-                                <h4 style="margin-top: 27px;"><strong><span style="color: rgb(0, 0, 0);">Bug fix</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">The "Random" option for stadium, weather, or wind settings now correctly randomises each time you move to the start match screen, instead of only randomising once when the settings are saved.</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-18-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M15 12h-1a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 18</h4>
-                                <p class="text-muted">August 1, 2024 by Chris</p>
-                                <p>This month's release brings you the latest in international rugby.</p>
-                                <h4><strong>Updated Test Lineups</strong></h4>
-                                <p>I've refreshed all Tier 1 nation lineups to reflect the current state of international rugby after the 2024 Six Nations and mid-year internationals.</p><img class="img-fluid" src="assets/img/eng.webp" alt="England">
-                                <p></p><img class="img-fluid" src="assets/img/nz.webp" alt="New Zealand">
-                                <h4><strong>New Tournament: Random World Cup 🏆</strong></h4>
-                                <p>Keep it fresh with a new tournament option!</p>
-                                <ul>
-                                    <li>Play a World Cup with a randomised draw</li>
-                                    <li>Uses current team lineups and ratings</li>
-                                </ul><img class="img-fluid" src="assets/img/random.webp" alt="Random World Cup">
-                                <p></p><img class="img-fluid" src="assets/img/aus.webp" alt="Australia">
-                                <h4 style="margin-top: 27px;"><strong>2023 World Cup Teams Preserved</strong></h4>
-                                <p>For those who want to relive the 2023 Rugby World Cup:</p>
-                                <ul>
-                                    <li>All 2023 World Cup teams are still available in the "2023 World Cup Tournament" and "Friendlies" modes</li>
-                                    <li>These teams retain their end-of-World Cup ratings</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-17-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 8h4l-2 8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 17</h4>
-                                <p class="text-muted">July 1, 2024 by Chris</p>
-                                <p>This month's release introduces international team selection!</p>
-                                <h4><strong>International Team Selection</strong></h4>
-                                <p>Now you can choose your ideal lineup for international teams, selecting from all eligible players in the game.<br>In previous versions, international teams had fixed lineups. Now, you can to create your own team from a pool of all eligible players.</p>
-                                <ul>
-                                    <li>Select players from any club team in the game</li>
-                                    <li>Build your ideal starting XV</li>
-                                    <li>Experiment with different combination</li>
-                                </ul><img class="img-fluid mt-2" src="assets/img/selectScotland.webp" alt="Select Scotland">
-                                <h4><strong>Player Eligibility</strong></h4>
-                                <p>Players are eligible for each Test Team based on their nationality in the game.</p><img class="img-fluid mt-2" src="assets/img/selectTonga.webp" alt="Select Tonga">
-                                <h4 style="margin-top: 27px;"><strong>Save &amp; Load</strong></h4>
-                                <p>Your custom international line-ups are saved automatically with your game progress.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-16-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M17 9a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 16</h4>
-                                <p class="text-muted">June 1, 2024 by Chris</p>
-                                <p>This month's release shows you the selected player on the screen.</p>
-                                <div class="row">
-                                    <div class="col"><img class="img-fluid col-md-6 p-1" src="assets/img/a1.webp" alt="W Ofahengaue and J Guscott"><img class="img-fluid col-md-6 p-1" src="assets/img/a2.webp" alt="M Catt"></div>
-                                </div>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Overview</span></strong></h4>
-                                <p>In the original game, New Zealand was clearly the best regular team. But the next best team was up for debate. According to the stats in the game code, Australia is 2nd, England 3rd and South Africa 4th with France rounding out the top 5.</p>
-                                <p>However, in reality South Africa could actually be better to play as due to the fact that they had Chester Williams on the left wing.</p>
-                                <p>Left wing is the main strike player in every team <a href="https://www.reddit.com/r/rugbyunion/comments/10mbnyn/why_is_lomu_so_good_in_jonah_lomu_rugby/">(I detail that here)</a>&nbsp;and Chester Williams was easy to identify because he had different skin colour to the rest of the team. This made it easy to know who to pass to.</p>
-                                <div class="row">
-                                    <div class="col"><img class="img-fluid col-md-6 p-1" src="assets/img/c2.webp" alt="I Jones and J Stransky"><img class="img-fluid col-md-6 p-1" src="assets/img/c1.webp" alt="Z Brooke and C Williams"></div>
-                                </div>
-                                <p>This is all due to one of the few aspects of Jonah Lomu Rugby that it was worse than other games, the UI would not show you who had the ball.</p>
-                                <p>I've fixed this in the mod! It now shows at the bottom of the screen which player is selected from each team and their position number.</p>
-                                <p>This makes it much easier to use the best players for the job and allows you to concentrate on gameplay rather than worrying about figuring out who is who.</p>
-                                <div class="row">
-                                    <div class="col"><img class="img-fluid col-md-6 p-1" src="assets/img/b1.webp" alt="H Plummer and T Ramos"><img class="img-fluid col-md-6 p-1" src="assets/img/b2.webp" alt="H Sotutu and R Ntamack"></div>
-                                </div>
-                                <h4 style="margin-top: 27px;"><strong>Performance Setting</strong></h4>
-                                <p>Reading the game memory to retrieve the selected player can slow down the games frame rate a small amount on slower PCs.</p>
-                                <p>Because of this I have added a setting to reduce the load on the PC (High, Medium or Low) or to turn the feature off completely.</p>
-                                <p>This setting reduces how often the selected player is retrieved resulting in better performance but a larger delay in the name appearing on screen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-15-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 15a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-3v-4h4"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 15</h4>
-                                <p class="text-muted">May 1, 2024 by Chris</p>
-                                <p>This month's release introduces Tours!</p>
-                                <h4><strong>Starting with British and Irish Lions 🦁</strong></h4>
-                                <p>We are starting with a British and Irish Lions Tour of New Zealand. More tours will be added next time. Let me know, which tours you want added!&nbsp;<a href="contact.html">Contact</a></p>
-                                <h4><strong>Tour</strong></h4>
-                                <p>Play an entire Tour of a country including matches against Clubs and a 3 Test series.</p><img class="img-fluid mt-2" src="assets/img/touroverview.webp" alt="British &amp; Irish Lions Tour of New Zealand">
-                                <h4 style="padding-top: 0px;margin-top: 27px;"><strong>Team Selection</strong>&nbsp;</h4>
-                                <p>Select your starting lineup at the start of the tour and at anytime throughout the tour.</p>
-                                <p>Select from a set of eligible players.</p><img class="img-fluid mt-2" src="assets/img/selectplayers.webp" alt="Select Lions Line-up">
-                                <h4 style="margin-top: 27px;"><strong>Save &amp; Load</strong></h4>
-                                <p>Save a tour to view or continue later, on the current or new device.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-14-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 8v3a1 1 0 0 0 1 1h3"></path>
-                                        <path d="M17 8v8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 14</h4>
-                                <p class="text-muted">April 1, 2024 by Chris</p>
-                                <p><span style="color: rgb(0, 0, 0);">This month's release is updating the old and starting something new...</span></p>
-                                <h4><strong><span style="color: rgb(0, 0, 0);">Updated Teams</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">With all Tier 1 club teams in the game, I'm now focussed on keeping the lineups up-to-date and current. Two of the most out of date teams were Super Rugby and the English Premiership.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">I've updated all 26 of those teams to their new starting lineups and added new kit colours for 2024.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">I have kept their old kits around if you prefer those too.</span></p><img class="img-fluid mt-2" src="assets/img/ltvsmp.webp" alt="Leicester Tigers vs Moana Pasifika">
-                                <h4 style="padding-top: 0px;margin-top: 27px;"><strong><span style="color: rgb(0, 0, 0);">Edit Teams</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">I am also starting the journey to let you edit and create content for the game. We are starting out with basic team editing, which means you can change the existing teams Name, Country of origin, Category and menu accent colour.</span></p>
-                                <p><span style="color: rgb(0, 0, 0);">I understand that player lineup and kit colour editing are the most important aspects of editing a team. So I'll be working on those soon.</span></p><img class="img-fluid mt-2" src="assets/img/editteam.webp" alt="Toulouse vs La Rochelle - Scrum.">
-                                <h4 style="margin-top: 27px;"><strong><span style="color: rgb(0, 0, 0);">Controller Setting</span></strong></h4>
-                                <p><span style="color: rgb(0, 0, 0);">Finally, I have added the ability to turn off built in controller support. This is useful for those who want to use their own controller mapping software to configure their own button layouts.</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-13-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 8h2.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-1.5h1.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-2.5"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 13</h4>
-                                <p class="text-muted">March 1, 2024 by Chris</p><p>This release brings 7 new Tournaments.</p>
-
-<img src="assets/img/tournaments.png" alt="New Tournaments Screen" class="img-fluid mt-2">
-
-<img src="assets/img/championscup.png" alt="Champions Cup" class="img-fluid mt-2">
-
-<h4>Tournaments 🏆</h4>
-
+    <a class="btn" href="download.html">Download</a>
+  </header>
+  <main class="doc">
+    <div class="head">
+      <h1>Version History</h1>
+      <p>All the details about the JLR mod updates.</p>
+    </div>
+    <aside class="idx" aria-label="Releases">
+      <div class="yr"><b>2026</b>
+        <ol>
+          <li><a href="#alpha-34" title="November 1, 2026" aria-label="JLR Alpha 34, November 1, 2026">34</a></li>
+          <li><a href="#alpha-33" title="August 7, 2026" aria-label="JLR Alpha 33, August 7, 2026">33</a></li>
+          <li><a href="#alpha-32" title="July 4, 2026" aria-label="JLR Alpha 32, July 4, 2026">32</a></li>
+          <li><a href="#alpha-31" title="May 1, 2026" aria-label="JLR Alpha 31, May 1, 2026">31</a></li>
+          <li><a href="#alpha-30" title="March 4, 2026" aria-label="JLR Alpha 30, March 4, 2026">30</a></li>
+          <li><a href="#alpha-29" title="January 9, 2026" aria-label="JLR Alpha 29, January 9, 2026">29</a></li>
+        </ol>
+      </div>
+      <div class="yr"><b>2025</b>
+        <ol>
+          <li><a href="#alpha-28" title="November 1, 2025" aria-label="JLR Alpha 28, November 1, 2025">28</a></li>
+          <li><a href="#alpha-27" title="September 1, 2025" aria-label="JLR Alpha 27, September 1, 2025">27</a></li>
+          <li><a href="#alpha-26" title="July 1, 2025" aria-label="JLR Alpha 26, July 1, 2025">26</a></li>
+          <li><a href="#alpha-25" title="May 1, 2025" aria-label="JLR Alpha 25, May 1, 2025">25</a></li>
+          <li><a href="#alpha-24" title="March 1, 2025" aria-label="JLR Alpha 24, March 1, 2025">24</a></li>
+          <li><a href="#alpha-23" title="January 1, 2025" aria-label="JLR Alpha 23, January 1, 2025">23</a></li>
+        </ol>
+      </div>
+      <div class="yr"><b>2024</b>
+        <ol>
+          <li><a href="#alpha-22" title="December 1, 2024" aria-label="JLR Alpha 22, December 1, 2024">22</a></li>
+          <li><a href="#alpha-21" title="November 1, 2024" aria-label="JLR Alpha 21, November 1, 2024">21</a></li>
+          <li><a href="#alpha-20" title="October 1, 2024" aria-label="JLR Alpha 20, October 1, 2024">20</a></li>
+          <li><a href="#alpha-19" title="September 1, 2024" aria-label="JLR Alpha 19, September 1, 2024">19</a></li>
+          <li><a href="#alpha-18" title="August 1, 2024" aria-label="JLR Alpha 18, August 1, 2024">18</a></li>
+          <li><a href="#alpha-17" title="July 1, 2024" aria-label="JLR Alpha 17, July 1, 2024">17</a></li>
+          <li><a href="#alpha-16" title="June 1, 2024" aria-label="JLR Alpha 16, June 1, 2024">16</a></li>
+          <li><a href="#alpha-15" title="May 1, 2024" aria-label="JLR Alpha 15, May 1, 2024">15</a></li>
+          <li><a href="#alpha-14" title="April 1, 2024" aria-label="JLR Alpha 14, April 1, 2024">14</a></li>
+          <li><a href="#alpha-13" title="March 1, 2024" aria-label="JLR Alpha 13, March 1, 2024">13</a></li>
+          <li><a href="#alpha-12" title="February 1, 2024" aria-label="JLR Alpha 12, February 1, 2024">12</a></li>
+          <li><a href="#alpha-11" title="January 1, 2024" aria-label="JLR Alpha 11, January 1, 2024">11</a></li>
+        </ol>
+      </div>
+      <div class="yr"><b>2023</b>
+        <ol>
+          <li><a href="#alpha-10" title="December 1, 2023" aria-label="JLR Alpha 10, December 1, 2023">10</a></li>
+          <li><a href="#alpha-9" title="November 1, 2023" aria-label="JLR Alpha 9, November 1, 2023">9</a></li>
+          <li><a href="#alpha-8" title="October 1, 2023" aria-label="JLR Alpha 8, October 1, 2023">8</a></li>
+          <li><a href="#alpha-7" title="September 3, 2023" aria-label="JLR Alpha 7, September 3, 2023">7</a></li>
+          <li><a href="#alpha-6" title="August 1, 2023" aria-label="JLR Alpha 6, August 1, 2023">6</a></li>
+          <li><a href="#alpha-5" title="July 1, 2023" aria-label="JLR Alpha 5, July 1, 2023">5</a></li>
+          <li><a href="#alpha-4" title="June 1, 2023" aria-label="JLR Alpha 4, June 1, 2023">4</a></li>
+          <li><a href="#alpha-3" title="May 1, 2023" aria-label="JLR Alpha 3, May 1, 2023">3</a></li>
+          <li><a href="#alpha-2" title="April 1, 2023" aria-label="JLR Alpha 2, April 1, 2023">2</a></li>
+          <li><a href="#alpha-1" title="March 1, 2023" aria-label="JLR Alpha 1, March 1, 2023">1</a></li>
+        </ol>
+      </div>
+    </aside>
+    <div class="col">
+      <article id="alpha-34" class="rel">
+        <header>
+          <h2>JLR Alpha 34</h2>
+          <p>November 1, 2026 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>We are now handing out team flags at the match.</p>
+          <img src="assets/img/flags.webp" width="1504" height="400" alt="Before and after: crowd flags at the match" loading="lazy">
+          <p>They are handing out team flags at the gates before kickoff.</p>
+          <img src="assets/img/flags2.webp" width="1504" height="400" alt="Before and after: crowd flags at the match" loading="lazy">
+          <h3>Custom Crowd Flags</h3>
+          <ul>
+            <li>The crowd in the stadium can now wave a custom flag instead of defaulting to the flag of the team's country.</li>
+            <li>Any team with a logo gets that logo as an animated crowd flag.</li>
+            <li>Teams without a logo get the standard crowd flag back</li>
+            <li>Loads the same way the team logo already does, so a team you customise yourself gets its own crowd flag automatically.</li>
+          </ul>
+          <h3>Updated Team Ratings and Squads</h3>
+          <p>Ratings and squads have been refreshed for every team across various competitions. I have updated the line-ups for <strong>49 teams</strong>.</p>
+          <p>In doing this, I've added over <strong>66 new players</strong> to the game! Each new player has been built out with a full attribute profile, including:</p>
+          <ul>
+            <li>Height and weight.</li>
+            <li>Skin and hair colour.</li>
+            <li>Skill ratings, determined by their team's overall rating and their position.</li>
+          </ul>
+          <h3>Minor changes</h3>
+          <ul>
+            <li>Players who are listed at more than one position across their teams now have a blended stat profile: two-thirds from their home position, the rest shared across the other positions. </li>
+            <li>I changed how the players stats are calculated so the game starts up faster.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-33" class="rel">
+        <header>
+          <h2>JLR Alpha 33</h2>
+          <p>August 7, 2026 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>Rugby's greatest rivalry is starting.</p>
+          <img src="assets/img/Screenshot%202026-08-07%20185458.webp" width="2256" height="1504" alt="Rugby&#x27;s Greatest Rivalry" loading="lazy">
+          <h3>New Tour: 2026 New Zealand Tour of South Africa</h3>
+          <p>An eight-match tour promoted as "Rugby's Greatest Rivalry", the return of traditional All Blacks tours to South Africa for the first time since professional rugby ended the touring format in 1996.</p>
+          <ul>
+            <li>Stormers v New Zealand</li>
+            <li>Sharks v New Zealand</li>
+            <li>Bulls v New Zealand</li>
+            <li>South Africa v New Zealand - 1st Test</li>
+            <li>Lions v New Zealand</li>
+            <li>South Africa v New Zealand - 2nd Test</li>
+            <li>South Africa v New Zealand - 3rd Test</li>
+            <li>South Africa v New Zealand - 4th Test</li>
+          </ul>
+          <h3>Tour Select Screen</h3>
+          <p>The 2025 B&amp;I Lions Tour of Australia remains playable. A new tour select screen lets you choose which tour to play before starting.</p>
+          <h3>Updated Team Ratings and Squads</h3>
+          <p>Ratings and squads have been refreshed for every team across various competitions. I have updated the line-ups for <strong>28 teams</strong>.</p>
+          <p>In doing this, I've added over <strong>75 new players</strong> to the game! Each new player has been built out with a full attribute profile, including:</p>
+          <ul>
+            <li>Height and weight.</li>
+            <li>Skin and hair colour.</li>
+            <li>Skill ratings, determined by their team's overall rating and their position.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-32" class="rel">
+        <header>
+          <h2>JLR Alpha 32</h2>
+          <p>July 4, 2026 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>Who's excited for the Nations Championship?<br>This month's release brings the biggest new international tournament in years, plus an update to teams and players.</p>
+          <img src="assets/img/Nations%20Championship-2000.webp" width="2000" height="1125" alt="Nations Championship" loading="lazy">
+          <h3>Nations Championship 🏆</h3>
+          <p>The headline feature for Alpha 32 is the brand-new 2026 Nations Championship. Designed to bring a connected, competitive narrative to the standard international test windows, the tournament sees the best of the Northern and Southern Hemispheres go head-to-head. I have fully implemented the 12-team tournament format:</p>
+          <ul>
+            <li><strong>Two Conferences:</strong> Play as any of the 12 teams, divided into the European Conference and the SANZAAR &amp; Pacific Conference.</li>
+            <li><strong>Full Schedule:</strong> Play the three July window matches (hosted in the South) and the three November window matches (hosted in the North).</li>
+            <li><strong>The Finals Weekend:</strong> Battle your way to the top of your conference to qualify for the Grand Final to crown the champion. <br><br>You can find the Nations Championship under Tournaments &gt; Global.</li>
+          </ul>
+          <h3>Updated Team Ratings and Squads</h3>
+          <p>Ratings and squads have been refreshed for every team across various competitions. I have updated the line-ups for <strong>25 teams</strong>.</p>
+          <p>In doing this, I've added over <strong>30 new players</strong> to the game! Each new player has been built out with a full attribute profile, including:</p>
+          <ul>
+            <li>Height and weight.</li>
+            <li>Skin and hair colour.</li>
+            <li>Skill ratings, determined by their team's overall rating and their position.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-31" class="rel">
+        <header>
+          <h2>JLR Alpha 31</h2>
+          <p>May 1, 2026 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>We've overhauled ratings and squads across all Super Rugby and NPC teams, added over 50 new players to their squads, and recalibrated the top 100 to reflect the best players competing today.</p>
+          <h3>Updated team ratings and squads</h3>
+          <p>Ratings and squads have been refreshed for every team across both competitions:</p>
+          <ul>
+            <li>Super Rugby: <strong>11 teams</strong></li>
+            <li>NPC: <strong>14 teams</strong></li>
+          </ul>
+          <h3>50+ new players added</h3>
+          <p>Each new player has been built out with a full attribute profile:</p>
+          <ul>
+            <li>Height and weight</li>
+            <li>Skin and hair colour</li>
+            <li>Skill ratings based on team overall rating and position</li>
+          </ul>
+          <h3>Top 100 recalibrated</h3>
+          <p>The top 100 player rankings have been recalibrated from the ground up to better represent the best players in the game today, not just historical standing. This applies across all players and competitions.</p>
+        </div>
+      </article>
+      <article id="alpha-30" class="rel">
+        <header>
+          <h2>JLR Alpha 30</h2>
+          <p>March 4, 2026 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This release is all about keeping the game current. Updated ratings across international, URC, Premiership and Top 14 teams, plus a heap of new players added to their squads.</p>
+          <h3>Updated Team Ratings</h3>
+          <p>I've refreshed the ratings for all teams across the following competitions:</p>
+          <ul>
+            <li>International</li>
+            <li>URC</li>
+            <li>English Premiership</li>
+            <li>Top 14</li>
+          </ul>
+          <h3>New Players</h3>
+          <p>In doing this, I've added over 200 new players to the game!<br><br>Each new player includes:</p>
+          <ul>
+            <li>Height and weight.</li>
+            <li>Skin and hair colour.</li>
+            <li>Skill ratings, determined by their team's overall rating and their position.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-29" class="rel">
+        <header>
+          <h2>JLR Alpha 29</h2>
+          <p>January 9, 2026 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release is the biggest jersey update ever.<br>I've refreshed the kits for 73 teams while preserving their older kits, plus added a few new teams and updated some tournaments.</p>
+          <img src="assets/img/NRB%20v%20USM.webp" width="1820" height="1024" alt="Newcastle Red Bulls v US Montauban" loading="lazy">
+          <h3>Jersey Overhaul</h3>
+          <p>A massive update to team kits across the board:</p>
+          <ul>
+            <li>Updated jerseys for 73 teams across all competitions</li>
+            <li>All teams now have both their new 2025/26 kits AND their previous designs</li>
+            <li>Home and away options preserved for every team</li>
+          </ul>
+          <h3>New Team</h3>
+          <p>US Montauban joins the Top 14! They were promoted from Pro D2.</p>
+          <ul>
+            <li>Full home and away kit</li>
+            <li>Complete player roster</li>
+            <li>Added to the Top 14 tournament</li>
+            <li>Vannes remains in the game and is available in Friendlies</li>
+          </ul>
+          <h3>Team Changes</h3>
+          <p>Newcastle Falcons → Newcastle Red Bulls<br>Updated name, logo and kit to reflect the club's new owners and branding.</p>
+          <h3>Tournament Updates</h3>
+          <p>Updated two major competitions to reflect the current rugby landscape:</p>
+          <ul>
+            <li><strong>Top 14</strong>: Now includes US Montauban</li>
+            <li><strong>English Premiership</strong>: Updated with Newcastle Red Bulls</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-28" class="rel">
+        <header>
+          <h2>JLR Alpha 28</h2>
+          <p>November 1, 2025 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release is a small change I've been wanting to add for a while, and is another step towards full customisation.<br>You can now change the colour of the player selector and kicking arrow.</p>
+          <img src="assets/img/Arrow%20comparison.webp" width="1608" height="311" alt="Arrow Comparison" loading="lazy">
+          <h3>Player Selector &amp; Kicking Arrow Colours</h3>
+          <p>You can now change the colour of the player selector and kicking arrow.</p>
+          <ul>
+            <li>Player 1 and player 2 colours are customisable. The CPU will remain white.</li>
+            <li>I also updated the sprite to be more like the PlayStation version of the game and made the default colours like the PlayStation version too.</li>
+            <li>Change the colours in the settings page.</li>
+            <li>The game has a limited colour palette so the colour may not be exactly as selected, but will select the closest possible.</li>
+          </ul>
+          <h3>Settings Refactor</h3>
+          <ul>
+            <li>Speaking of settings, I have also added the remaining settings from the original game. I.e. the ability to toggle replays on and off, toggle commentary and sound off too.</li>
+            <li>By adding all these extra settings we now have too many settings for one screen, so I've split them into Match Settings and System Settings.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-27" class="rel">
+        <header>
+          <h2>JLR Alpha 27</h2>
+          <p>September 1, 2025 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>In the original game there was no difficulty setting.<br>For Friendlies, Classic Matches, World Cup and Territories Cup there was definitely no difficulty setting. For custom knock out tournaments they had one, but all it did was add higher rated teams to the tournament.<br>This is also how we currently get a tougher challenge in JLR, by playing as a weaker team, or going up against highly rated teams.<br>But what if you wanted to still use your beloved club team and still be challenged, or what if you are from a lower tier country and want to compete better in the World Cup?<br><br>I've introduced a difficulty system to JLR:</p>
+          <ul>
+            <li>Easy: Boosts your teams stats by 10% while decreasing the CPU stats by 10%.</li>
+            <li>Normal: Keeps it as it was.</li>
+            <li>Hard: Boosts the CPU players while nerfing yours.</li>
+          </ul>
+          <p>I've also had feedback, from people who are new to the game, that it plays very fast. This is what most of us like about the game, but for newcomers, it can be quite a steep learning curve.<br>So I've also added a beginner difficulty level.<br>Beginner is the same as Easy in terms of player stats, but it also slows the game down.<br>This level is not for most of us, but it can be useful for those getting started.<br>The difficulty system only applies to Player vs CPU matches. Player vs Player games remain unaffected to ensure fair competition.<br>Access the difficulty settings in the normal settings screen accessible from the main menu or just before starting a match.</p>
+          <img src="assets/img/Difficulty.webp" width="1650" height="650" alt="Difficulty setting" loading="lazy">
+          <h3>Details</h3>
+          <p><br>Difficulty settings apply to tournaments and classic matches too. However, they do not apply when using the original teams as they are already loaded into the game.<br>So anyone hoping to be at the final classic match on Easy, sorry.<br>The difficulty setting doesn't change the stats when playing local multiplayer against another person. But the slow down does apply if you have it set to Beginner.</p>
+        </div>
+      </article>
+      <article id="alpha-26" class="rel">
+        <header>
+          <h2>JLR Alpha 26</h2>
+          <p>July 1, 2025 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The British &amp; Irish Lions have been making the journey south for over a century, bringing together the best players from four nations under one jersey. The 2025 tour of Australia has started and there's genuine excitement building across the countries involved. This tour is different with the addition of an ANZAC team and an Indigenous/Pasifika team both honouring important heritage and adding depth to the competition. Let's play!</p>
+          <img src="assets/img/b%26i%20lions%20aus-2000.webp" width="2000" height="1125" alt="British &amp; Irish Lions Tour of Australia" loading="lazy">
+          <h3>2025 British &amp; Irish Lions Tour of Australia</h3>
+          <p>A complete tour featuring 9 matches across Australia.<br>Tour matches include:</p>
+          <ul>
+            <li>vs Western Force</li>
+            <li>vs Queensland Reds</li>
+            <li>vs NSW Waratahs</li>
+            <li>vs ACT Brumbies</li>
+            <li>vs ANZAC XV</li>
+            <li>vs Australia – First Test</li>
+            <li>vs First Nations and Pasifika XV</li>
+            <li>vs Australia – Second Test</li>
+            <li>vs Australia – Third Test</li>
+          </ul>
+          <h3>New Teams Added</h3>
+          <ul>
+            <li>ANZAC XV - Players from both Australia and New Zealand</li>
+            <li>First Nations &amp; Pasifika XV - Celebrating indigenous rugby heritage</li>
+          </ul>
+          <p>Both teams come with home and away jerseys.<br>The teams are yet to be announced, so I have selected my own. I'll update these once they have been announced.</p>
+          <h3>Lions Squad Management</h3>
+          <p>Updated the Lions selection screen to only allow selection of players in the 2025 squad only.</p>
+          <h3>Player Ratings</h3>
+          <p>Updated player ratings across the board to reflect current form and performances.</p>
+          <h3>Bug Fixes</h3>
+          <p>Fixed a bug that meant a custom team or edited team couldn't be deleted or reset.</p>
+        </div>
+      </article>
+      <article id="alpha-25" class="rel">
+        <header>
+          <h2>JLR Alpha 25</h2>
+          <p>May 1, 2025 by Chris</p>
+        </header>
+        <div class="prose">
+          <p><br>This month's release adds lots of new players, a new team and a new playoff format.</p>
+          <h3>Updated Teams</h3>
+          <p>I have updated the line-ups of all <strong>87 </strong>international and club teams.</p>
+          <ul>
+            <li>International</li>
+            <li>URC</li>
+            <li>Top 14</li>
+            <li>Super Rugby</li>
+            <li>NPC</li>
+          </ul>
+          <p>In doing this, I've added over <strong>300</strong> new players to the game!</p>
+          <img src="assets/img/Screenshot%202025-05-01%20125445.webp" width="1920" height="1080" alt="Vannes" loading="lazy">
+          <h3>New Team - Vannes</h3>
+          <p>Rugby Club Vannes is now part of the Top 14 after gaining promotion last year. I've added them to the game and the Top 14 tournament.</p>
+          <h3>Super Rugby</h3>
+          <p>Sadly Melbourne Rebels went under last year, so I have removed them from Super Rugby Pacific. Don't worry though, I've still kept them in the game so you can use them in friendlies if you want.</p>
+          <p>I have also updated the Super Rugby playoff system. It is now only 6 teams and is much more complicated than other playoff formats with rankings and a "Lucky Loser" concept determining the semi finals.</p>
+        </div>
+      </article>
+      <article id="alpha-24" class="rel">
+        <header>
+          <h2>JLR Alpha 24</h2>
+          <p>March 1, 2025 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This update expands customisation with new field types and additional field markings.</p>
+          <img src="assets/img/Pitches-1.webp" width="2560" height="3732" alt="Pitches" loading="lazy">
+          <h3>New Features:</h3>
+          <ul>
+            <li>Expanded Field Types: Choose from Checkered, Vertical Stripes, Horizontal Stripes, and Diamond field designs.</li>
+            <li>Weather-Dependent Fields: Field appearance adapts to conditions—Normal, Muddy, or Icy, exactly like the original game.</li>
+            <li>Additional Field Markings: Customise your pitch with Classic, Modern, Modern with Numbers, Minimal, or Rugby League markings.</li>
+            <li>All new field types and markings can be selected in Settings, giving players full control over their preferred stadium look.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-23" class="rel">
+        <header>
+          <h2>JLR Alpha 23</h2>
+          <p>January 1, 2025 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This release focuses on creative control and simplifying the customisation process.</p>
+          <img src="assets/img/edit_logo-2000.webp" width="2000" height="1125" alt="Edit Logo" loading="lazy">
+          <h3>New Features</h3>
+          <ul>
+            <li>Implemented window mode functionality with allowing you to toggle between windowed and full-screen mode</li>
+            <li>Added team logo customisation feature<br>
+            <ul>
+              <li>Logos display across menu and in-game interfaces</li>
+              <li>In-game preview system implements limited color palette to accurately reflect final appearance</li>
+            </ul> </li>
+          </ul>
+          <h3>Player Management</h3>
+          <ul>
+            <li>Added the ability to select your teams goalkicker on the player selection screen</li>
+            <li>Expanded player selection pool to include players from all countries, removing previous team nationality restrictions</li>
+          </ul>
+          <h3>Updates</h3>
+          <ul>
+            <li>Champions Cup 2024-25<br>
+            <ul>
+              <li>Updated the teams and pools for this year's competition.</li>
+              <li>Reduced the round robin games to 4 games (In real life teams do not play against teams from their local competition)</li>
+            </ul> </li>
+          </ul>
+          <h3>Bug Fixes</h3>
+          <ul>
+            <li>Resolved various crashes</li>
+            <li>Made the generation of random IDs for a new Team more random to avoid clashes.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-22" class="rel">
+        <header>
+          <h2>JLR Alpha 22</h2>
+          <p>December 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>We are almost at our destination of full team customisation!</p>
+          <p>This release introduces the ability to create new players and teams.</p>
+          <p>Now, you’re not limited to just editing existing players and teams—you can build entirely new lineups.</p>
+          <img src="assets/img/Customise-2000.webp" width="2000" height="1125" alt="Customise" loading="lazy">
+          <p>Create your own local club team including all your mates, create a fantasy team or simply add yourself to your favourite club or national team.</p>
+          <h3>New Features:</h3>
+          <ul>
+            <li>New Player Creation: You can now create brand-new players. The player is saved to your saves folder in a simple json format and can be copied between PCs or versions.</li>
+            <li>New Team Creation: Build your own team from the ground up.</li>
+            <li>Each team has a unique ID and is saved to your saves folder in a simple json format and can be copied between PCs or versions.</li>
+          </ul>
+          <h3>Updates:</h3>
+          <ul>
+            <li>Teams: Updated International team ratings following the latest Test matches.</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-21" class="rel">
+        <header>
+          <h2>JLR Alpha 21</h2>
+          <p>November 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>Customisation keeps getting better. This month I'm adding the ability to edit players.</p>
+          <img src="assets/img/Ardie%20Savea-2000.webp" width="2000" height="1125" alt="Edit Ardie Savea" loading="lazy">
+          <h3>Player Customisation</h3>
+          <p>Edit any regular player in the game</p>
+          <ul>
+            <li>Modify core attributes<br>
+            <ul>
+              <li>Country of origin: Affects international eligibility</li>
+              <li>Primary position: Influences specific ratings</li>
+              <li>Overall player rating</li>
+              <li>Physical characteristics
+              <ul>
+                <li>Height</li>
+                <li>Weight</li>
+              </ul> </li>
+              <li>Appearance
+              <ul>
+                <li>Skin colour</li>
+                <li>Hair colour</li>
+              </ul> </li>
+            </ul> </li>
+            <li>Changes saved to json files and can be edited outside of the game.</li>
+            <li>Edits preserved between sessions</li>
+            <li>Ratings update based on position changes</li>
+            <li>Changes saved to json files and can be edited outside of the game.</li>
+            <li>Compatible with previous customisation features</li>
+            <li>Edits exportable between game versions</li>
+            <li>Changes reflect immediately in-game</li>
+          </ul>
+          <p>This update builds on our previous customization features (team selection, kit editing) to give you even more control over your rugby experience. All player edits are saved alongside your team customisations in the Saves folder.</p>
+        </div>
+      </article>
+      <article id="alpha-20" class="rel">
+        <header>
+          <h2>JLR Alpha 20</h2>
+          <p>October 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>Our march towards full team customisation continues. This months release let's you change the players in any team. I also now show player rating information to allow you to make more informed decisions.</p>
+          <p>This feature was requested by patron François. Thanks!</p>
+          <img src="assets/img/Sto%20select.webp" width="2256" height="1269" alt="Stormers" loading="lazy">
+          <h3>Select Players ✅</h3>
+          <ul>
+            <li>You can select different players to be in any regular team. (A regular team is one that was not in the original game or a historical or fantasy team.)</li>
+            <li>Edits are saved in the Saves folder and can be moved to new releases or edited outside of the game.</li>
+          </ul>
+          <img src="assets/img/Aus%20select.webp" width="2256" height="1269" alt="Australia" loading="lazy">
+          <h3>Player Ratings 💯</h3>
+          <ul>
+            <li>The player selection and switch screens now show overall player ratings, height, weight and one key stat.</li>
+            <li>The key stat shown is what is key for their position e.g. strength rating for Props, Halfbacks their pass and so on.</li>
+            <li>A player's overall rating will change if you change their position.</li>
+          </ul>
+          <img src="assets/img/Ben%20select.webp" width="2256" height="1269" alt="Benetton" loading="lazy">
+          <h3>Special Note</h3>
+          <p>As you know player ratings are both contentious and very subjective, it is almost impossible to manually assign ratings to over a thousand players (this is my side gig!). This means there will definitely be player ratings you disagree with, I am open to constructive feedback however, and will consider modifying ratings for the next release.</p>
+        </div>
+      </article>
+      <article id="alpha-19" class="rel">
+        <header>
+          <h2>JLR Alpha 19</h2>
+          <p>September 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>We are continuing our journey towards customisable teams in JLR. This release brings the ability to create and edit the team kits!</p>
+          <h3>Kit Customisation</h3>
+          <ul>
+            <li>Change the colours of any part of the jersey, shorts or socks that the game supports.</li>
+            <li>Use the colour picker or hex code to get the exact colours you want.</li>
+            <li>Add as many kits as you like to each team.</li>
+            <li>Edits are saved in a simple json format which allows you to edit them outside of the game too.</li>
+          </ul>
+          <img src="assets/img/edit_kit.webp" width="2256" height="1269" alt="Edit Kit" loading="lazy">
+          <h3>Player Pacific Nations Cup</h3>
+          <p>The new Pacific Nations Cup format was launched this month. They now have 2 pools of 3 and come together for a semi final and final. This has been added to the mod. Find it under Tournaments &gt; Global.</p>
+          <ul>
+            <li>Pool A
+            <ul>
+              <li>Fiji</li>
+              <li>Samoa</li>
+              <li>Tonga</li>
+            </ul> </li>
+            <li>Pool B
+            <ul>
+              <li>Canada</li>
+              <li>Japan</li>
+              <li>USA</li>
+            </ul> </li>
+            <li>Playoffs
+            <ul>
+              <li>Semi final</li>
+              <li>Final</li>
+            </ul> </li>
+          </ul>
+          <h3>Bug fix</h3>
+          <p>The "Random" option for stadium, weather, or wind settings now correctly randomises each time you move to the start match screen, instead of only randomising once when the settings are saved.</p>
+        </div>
+      </article>
+      <article id="alpha-18" class="rel">
+        <header>
+          <h2>JLR Alpha 18</h2>
+          <p>August 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release brings you the latest in international rugby.</p>
+          <h3>Updated Test Lineups</h3>
+          <p>I've refreshed all Tier 1 nation lineups to reflect the current state of international rugby after the 2024 Six Nations and mid-year internationals.</p>
+          <img src="assets/img/eng.webp" width="2256" height="1268" alt="England" loading="lazy">
+          <img src="assets/img/nz.webp" width="2256" height="1268" alt="New Zealand" loading="lazy">
+          <h3>New Tournament: Random World Cup 🏆</h3>
+          <p>Keep it fresh with a new tournament option!</p>
+          <ul>
+            <li>Play a World Cup with a randomised draw</li>
+            <li>Uses current team lineups and ratings</li>
+          </ul>
+          <img src="assets/img/random.webp" width="2256" height="1268" alt="Random World Cup" loading="lazy">
+          <img src="assets/img/aus.webp" width="2256" height="1268" alt="Australia" loading="lazy">
+          <h3>2023 World Cup Teams Preserved</h3>
+          <p>For those who want to relive the 2023 Rugby World Cup:</p>
+          <ul>
+            <li>All 2023 World Cup teams are still available in the "2023 World Cup Tournament" and "Friendlies" modes</li>
+            <li>These teams retain their end-of-World Cup ratings</li>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-17" class="rel">
+        <header>
+          <h2>JLR Alpha 17</h2>
+          <p>July 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release introduces international team selection!</p>
+          <h3>International Team Selection</h3>
+          <p>Now you can choose your ideal lineup for international teams, selecting from all eligible players in the game.<br>In previous versions, international teams had fixed lineups. Now, you can to create your own team from a pool of all eligible players.</p>
+          <ul>
+            <li>Select players from any club team in the game</li>
+            <li>Build your ideal starting XV</li>
+            <li>Experiment with different combination</li>
+          </ul>
+          <img src="assets/img/selectScotland.webp" width="2256" height="1269" alt="Select Scotland" loading="lazy">
+          <h3>Player Eligibility</h3>
+          <p>Players are eligible for each Test Team based on their nationality in the game.</p>
+          <img src="assets/img/selectTonga.webp" width="2256" height="1269" alt="Select Tonga" loading="lazy">
+          <h3>Save &amp; Load</h3>
+          <p>Your custom international line-ups are saved automatically with your game progress.</p>
+        </div>
+      </article>
+      <article id="alpha-16" class="rel">
+        <header>
+          <h2>JLR Alpha 16</h2>
+          <p>June 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release shows you the selected player on the screen.</p>
+          <img src="assets/img/a1.webp" width="1729" height="1080" alt="W Ofahengaue and J Guscott" loading="lazy">
+          <img src="assets/img/a2.webp" width="1729" height="1080" alt="M Catt" loading="lazy">
+          <h3>Overview</h3>
+          <p>In the original game, New Zealand was clearly the best regular team. But the next best team was up for debate. According to the stats in the game code, Australia is 2nd, England 3rd and South Africa 4th with France rounding out the top 5.</p>
+          <p>However, in reality South Africa could actually be better to play as due to the fact that they had Chester Williams on the left wing.</p>
+          <p>Left wing is the main strike player in every team <a href="https://www.reddit.com/r/rugbyunion/comments/10mbnyn/why_is_lomu_so_good_in_jonah_lomu_rugby/">(I detail that here)</a> and Chester Williams was easy to identify because he had different skin colour to the rest of the team. This made it easy to know who to pass to.</p>
+          <img src="assets/img/c2.webp" width="1729" height="1080" alt="I Jones and J Stransky" loading="lazy">
+          <img src="assets/img/c1.webp" width="1729" height="1080" alt="Z Brooke and C Williams" loading="lazy">
+          <p>This is all due to one of the few aspects of Jonah Lomu Rugby that it was worse than other games, the UI would not show you who had the ball.</p>
+          <p>I've fixed this in the mod! It now shows at the bottom of the screen which player is selected from each team and their position number.</p>
+          <p>This makes it much easier to use the best players for the job and allows you to concentrate on gameplay rather than worrying about figuring out who is who.</p>
+          <img src="assets/img/b1.webp" width="1729" height="1080" alt="H Plummer and T Ramos" loading="lazy">
+          <img src="assets/img/b2.webp" width="1729" height="1080" alt="H Sotutu and R Ntamack" loading="lazy">
+          <h3>Performance Setting</h3>
+          <p>Reading the game memory to retrieve the selected player can slow down the games frame rate a small amount on slower PCs.</p>
+          <p>Because of this I have added a setting to reduce the load on the PC (High, Medium or Low) or to turn the feature off completely.</p>
+          <p>This setting reduces how often the selected player is retrieved resulting in better performance but a larger delay in the name appearing on screen.</p>
+        </div>
+      </article>
+      <article id="alpha-15" class="rel">
+        <header>
+          <h2>JLR Alpha 15</h2>
+          <p>May 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release introduces Tours!</p>
+          <h3>Starting with British and Irish Lions 🦁</h3>
+          <p>We are starting with a British and Irish Lions Tour of New Zealand. More tours will be added next time. Let me know, which tours you want added! <a href="contact.html">Contact</a></p>
+          <h3>Tour</h3>
+          <p>Play an entire Tour of a country including matches against Clubs and a 3 Test series.</p>
+          <img src="assets/img/touroverview.webp" width="1920" height="1080" alt="British &amp; Irish Lions Tour of New Zealand" loading="lazy">
+          <h3>Team Selection</h3>
+          <p>Select your starting lineup at the start of the tour and at anytime throughout the tour.</p>
+          <p>Select from a set of eligible players.</p>
+          <img src="assets/img/selectplayers.webp" width="1920" height="1080" alt="Select Lions Line-up" loading="lazy">
+          <h3>Save &amp; Load</h3>
+          <p>Save a tour to view or continue later, on the current or new device.</p>
+        </div>
+      </article>
+      <article id="alpha-14" class="rel">
+        <header>
+          <h2>JLR Alpha 14</h2>
+          <p>April 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release is updating the old and starting something new...</p>
+          <h3>Updated Teams</h3>
+          <p>With all Tier 1 club teams in the game, I'm now focussed on keeping the lineups up-to-date and current. Two of the most out of date teams were Super Rugby and the English Premiership.</p>
+          <p>I've updated all 26 of those teams to their new starting lineups and added new kit colours for 2024.</p>
+          <p>I have kept their old kits around if you prefer those too.</p>
+          <img src="assets/img/ltvsmp.webp" width="2256" height="1269" alt="Leicester Tigers vs Moana Pasifika" loading="lazy">
+          <h3>Edit Teams</h3>
+          <p>I am also starting the journey to let you edit and create content for the game. We are starting out with basic team editing, which means you can change the existing teams Name, Country of origin, Category and menu accent colour.</p>
+          <p>I understand that player lineup and kit colour editing are the most important aspects of editing a team. So I'll be working on those soon.</p>
+          <img src="assets/img/editteam-2000.webp" width="2000" height="1125" alt="Edit Team" loading="lazy">
+          <h3>Controller Setting</h3>
+          <p>Finally, I have added the ability to turn off built in controller support. This is useful for those who want to use their own controller mapping software to configure their own button layouts.</p>
+        </div>
+      </article>
+      <article id="alpha-13" class="rel">
+        <header>
+          <h2>JLR Alpha 13</h2>
+          <p>March 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This release brings 7 new Tournaments.</p>
+          <img src="assets/img/tournaments.webp" width="820" height="461" alt="New Tournaments Screen" loading="lazy">
+          <img src="assets/img/championscup.webp" width="820" height="461" alt="Champions Cup" loading="lazy">
+          <h3>Tournaments 🏆</h3>
           <li>Champions Cup</li>
-          <uL>
+          <ul>
             <li>4 Pools of 5 teams</li>
             <li>Quarter finals, Semi finals, Final.</li>
-          </uL>
-
+          </ul>
           <li>Super Rugby AU</li>
-          <uL>
+          <ul>
             <li>5 teams</li>
             <li>4 rounds, Qualifying final, Final</li>
-          </uL>
-
+          </ul>
           <li>Super Rugby Aotearoa</li>
-          <uL>
+          <ul>
             <li>5 teams</li>
             <li>4 rounds, Final</li>
-          </uL>
-
-
-<img src="assets/img/urcshields.gif" alt="URC Shields" class="img-fluid mt-2">
-
-<h4>Territories Cup</h4>
-
+          </ul>
+          <img src="assets/img/urcshields.gif" width="820" height="461" alt="URC Shields" loading="lazy">
+          <h3>Territories Cup</h3>
           <li>Irish Shield</li>
-          <uL>
+          <ul>
             <li>4 teams</li>
-          </uL>
-
+          </ul>
           <li>Welsh Shield</li>
-          <uL>
+          <ul>
             <li>4 teams</li>
-          </uL>
-
+          </ul>
           <li>South African Shield</li>
-          <uL>
+          <ul>
             <li>4 teams</li>
-          </uL>
-
+          </ul>
           <li>Scottish Italian Shield</li>
-          <uL>
+          <ul>
             <li>4 teams</li>
-          </uL>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-12-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 8h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 12</h4>
-                                <p class="text-muted">February 1, 2024 by Chris</p><p>United Rugby Championship!!</p>
+          </ul>
+        </div>
+      </article>
+      <article id="alpha-12" class="rel">
+        <header>
+          <h2>JLR Alpha 12</h2>
+          <p>February 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>United Rugby Championship!!</p>
           <p>The biggest Tier 1 club competition is in full swing, and now you can play it in Jonah Lomu Rugby too.</p>
-
-          <div class="container">
-            <div class="row">
-              <div class="col-md-6">
-                <img src="assets/img/mun-sto1.webp" alt="Munster vs Stormers" class="img-fluid mt-2">
-              </div>
-              <div class="col-md-6">
-                <img src="assets/img/mun-sto2.webp" alt="Glasgow vs Cardiff" class="img-fluid mt-2">
-              </div>
-            </div>
-            </p>
-            <div class="row">
-              <div class="col-md-6">
-                <img src="assets/img/lei-ben1.webp" alt="Munster vs Stormers" class="img-fluid mt-2">
-              </div>
-              <div class="col-md-6">
-                <img src="assets/img/lei-ben2.webp" alt="Glasgow vs Cardiff" class="img-fluid mt-2">
-              </div>
-            </div>
-            </p>
-            <div class="row">
-              <div class="col-md-6">
-                <img src="assets/img/gla-car2.webp" alt="Munster vs Stormers" class="img-fluid mt-2">
-              </div>
-              <div class="col-md-6">
-                <img src="assets/img/gla-car1.webp" alt="Glasgow vs Cardiff" class="img-fluid mt-2">
-              </div>
-            </div>
-          </div>
-
-
-          <h4>New teams 👕</h4>
+          <img src="assets/img/mun-sto1.webp" width="1228" height="768" alt="Munster vs Stormers" loading="lazy">
+          <img src="assets/img/mun-sto2.webp" width="1228" height="768" alt="Munster vs Stormers" loading="lazy">
+          <img src="assets/img/lei-ben1.webp" width="1228" height="768" alt="Leinster vs Benetton" loading="lazy">
+          <img src="assets/img/lei-ben2.webp" width="1228" height="768" alt="Leinster vs Benetton" loading="lazy">
+          <img src="assets/img/gla-car2.webp" width="1228" height="768" alt="Glasgow vs Cardiff" loading="lazy">
+          <img src="assets/img/gla-car1.webp" width="1228" height="768" alt="Glasgow vs Cardiff" loading="lazy">
+          <h3>New teams 👕</h3>
           <li>Benetton</li>
           <li>Bulls</li>
           <li>Cardiff</li>
@@ -882,33 +740,22 @@
           <li>Stormers</li>
           <li>Ulster</li>
           <li>Zebre Parma</li>
-
-
-          <h4>Tournament 🏆</h4>
+          <h3>Tournament 🏆</h3>
           <li>URC</li>
           <li>15 rounds, Quarter finals, Semi finals, Final.</li>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-11-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M8 10l2 -2v8"></path>
-                                        <path d="M14 10l2 -2v8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 11</h4>
-                                <p class="text-muted">January 1, 2024 by Chris</p><p>Bonjour and Happy New Year!</p>
+        </div>
+      </article>
+      <article id="alpha-11" class="rel">
+        <header>
+          <h2>JLR Alpha 11</h2>
+          <p>January 1, 2024 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>Bonjour and Happy New Year!</p>
           <p>This month brings the French Top 14 to Jonah Lomu Rugby.</p>
-
-          <img src="assets/img/top14.png" alt="Toulouse vs La Rochelle" class="img-fluid mt-2">
-  
-          <img src="assets/img/top14lineout.png" alt="Stade Français vs Racing - Lineout" class="img-fluid mt-2">
-
-          <h4>New teams</h4>
+          <img src="assets/img/top14.webp" width="640" height="400" alt="Toulouse vs La Rochelle" loading="lazy">
+          <img src="assets/img/top14lineout.webp" width="640" height="400" alt="Stade Français vs Racing - Lineout" loading="lazy">
+          <h3>New teams</h3>
           <li>Bayonne</li>
           <li>Bordeaux Bègles</li>
           <li>Castres</li>
@@ -923,106 +770,69 @@
           <li>Stade Français</li>
           <li>Toulon</li>
           <li>Toulouse</li>
-
-          <h4>Tournament 🏆</h4>
+          <h3>Tournament 🏆</h3>
           <p>Top 14!</p>
           <p>Changed bonus point system to also support getting a Loss Bonus Point for a margin of only 5 or less.</p>
-          <p>Changed bonus point system to also support getting a Try bonus point for scoring 3 more tries than your
-            opponent.</p>
-          <p>Changed playoff system to support 6 teams in the playoffs. The top 2 teams get a Bye in the first round of
-            the playoffs.</p>
-
-          <img src="assets/img/top14scrum.png" alt="Toulouse vs La Rochelle - Scrum." class="img-fluid mt-2">
-
-          <h4>Game Launcher Improvements</h4>
+          <p>Changed bonus point system to also support getting a Try bonus point for scoring 3 more tries than your opponent.</p>
+          <p>Changed playoff system to support 6 teams in the playoffs. The top 2 teams get a Bye in the first round of the playoffs.</p>
+          <img src="assets/img/top14scrum.webp" width="640" height="400" alt="Toulouse vs La Rochelle - Scrum." loading="lazy">
+          <h3>Game Launcher Improvements</h3>
           <p>Updated the Launcher to support a new file.</p>
           <p>Updated the Launcher to look for the file in the Downloads folder and automatically load it if found.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-10-small">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7 10l2 -2v8"></path>
-                                        <path d="M13 10v4a2 2 0 1 0 4 0v-4a2 2 0 1 0 -4 0z"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 10</h4>
-                                <p class="text-muted">December 1, 2023 by Chris</p><p>This month's release is the all-new Territories Cup! Read on to see all the details.</p>
-
-          <img src="assets/img/tcfc.webp" alt="Fusion Cup." class="img-fluid mt-2">
+        </div>
+      </article>
+      <article id="alpha-10" class="rel">
+        <header>
+          <h2>JLR Alpha 10</h2>
+          <p>December 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>This month's release is the all-new Territories Cup! Read on to see all the details.</p>
+          <img src="assets/img/tcfc.webp" width="1920" height="1080" alt="Fusion Cup." loading="lazy">
           <p>Fusion Cup.</p>
-
-          <img src="assets/img/tcac.webp" alt="Fusion Cup." class="img-fluid mt-2">
+          <img src="assets/img/tcac.webp" width="1920" height="1080" alt="Fusion Cup." loading="lazy">
           <p>Americas Cup.</p>
-
-          <img src="assets/img/tcec.webp" alt="Fusion Cup." class="img-fluid mt-2">
+          <img src="assets/img/tcec.webp" width="1920" height="1080" alt="Fusion Cup." loading="lazy">
           <p>European Cup.</p>
-
-          <img src="assets/img/tcextra.webp" alt="Fusion Cup." class="img-fluid mt-2">
+          <img src="assets/img/tcextra.webp" width="1920" height="1080" alt="Fusion Cup." loading="lazy">
           <p>Extraordinary Cup.</p>
-
-          <h4>New Territories Cups 🏆</h4>
-          <p>In addition to the 6 Nations and Rugby Championship, I've added European Cup, Americas Cup and Pasifika
-            Cup.
-          </p>
-          <p>Now, just like the original game, you need to win all the Territories Cups to unlock two special
-            tournaments, which I'm
-            calling the Fusion Cup and the Extraordinary Cup.</p>
-          <p>The Fusion Cup is contested by teams made up of players from multiple countries: the B&I Lions, Barbarians,
-            Pacific
-            Islanders and South American XV.</p>
+          <h3>New Territories Cups 🏆</h3>
+          <p>In addition to the 6 Nations and Rugby Championship, I've added European Cup, Americas Cup and Pasifika Cup. </p>
+          <p>Now, just like the original game, you need to win all the Territories Cups to unlock two special tournaments, which I'm calling the Fusion Cup and the Extraordinary Cup.</p>
+          <p>The Fusion Cup is contested by teams made up of players from multiple countries: the B&amp;I Lions, Barbarians, Pacific Islanders and South American XV.</p>
           <p>The Extraordinary Cup, like the original game has a few fictional teams along with the World XV.</p>
-
-          <h4>New teams 🌍</h4>
+          <h3>New teams 🌍</h3>
           <p>Available right away:</p>
           <li>Spain</li>
           <li>USA</li>
           <li>Canada</li>
-          <p></p>
           <p>Unlockable:</p>
           <li><a href="https://en.wikipedia.org/wiki/Barbarian_F.C.">Barbarians</a></li>
-          <li><a href="https://en.wikipedia.org/wiki/British_%26_Irish_Lions">British & Irish Lions</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/British_%26_Irish_Lions">British &amp; Irish Lions</a></li>
           <li><a href="https://en.wikipedia.org/wiki/Pacific_Islanders_rugby_union_team">Pacific Islanders</a></li>
           <li><a href="https://en.wikipedia.org/wiki/South_American_Jaguars">South America XV</a></li>
           <li><a href="https://en.wikipedia.org/wiki/World_XV">World XV</a></li>
           <li>JLR All-Stars. - A team of regular players, but each with one exceptional ability.</li>
           <li>Ant another special team.</li>
-
-          <h4>Unlockables</h4>
+          <h3>Unlockables</h3>
           <p>Winning the Fusion or Extraordinary Cup with a team will unlock that team for use in Friendlies.</p>
-
-          <h4>Features</h4>
+          <h3>Features</h3>
           <p>Added a trophy icon every time you win a Territories Cup.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-9">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M16 8a4 4 0 1 0 -8 0v1a4 4 0 1 0 8 0"></path>
-                                        <path d="M8 16a4 4 0 1 0 8 0v-8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 9</h4>
-                                <p class="text-muted">November 1, 2023 by Chris</p><p>Congratulations South Africa, World Cup Champions for the 4th time! 🎉</p>
+        </div>
+      </article>
+      <article id="alpha-9" class="rel">
+        <header>
+          <h2>JLR Alpha 9</h2>
+          <p>November 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>Congratulations South Africa, World Cup Champions for the 4th time! 🎉</p>
           <p>We are celebrating the end of the World Cup by adding all of the World Cup Champions to JLR!</p>
-
-
-          <h4>New Champions Tournament 🏆</h4>
+          <h3>New Champions Tournament 🏆</h3>
           <p>Celebrate the World Cup champions by participating in an epic Champions Tournament.</p>
-          <p>Take part in a round-robin competition, Semi finals & Final</p>
-
-
-          <h4>New teams 🌍</h4>
-          <p>10 new teams that have made their mark in World Cup history, including the latest 2023 champions, South
-            Africa.</p>
+          <p>Take part in a round-robin competition, Semi finals &amp; Final</p>
+          <h3>New teams 🌍</h3>
+          <p>10 new teams that have made their mark in World Cup history, including the latest 2023 champions, South Africa.</p>
           <li>1987 New Zealand</li>
           <li>1991 Australia</li>
           <li>1995 South Africa</li>
@@ -1033,74 +843,48 @@
           <li>2015 New Zealand</li>
           <li>2019 South Africa</li>
           <li>2023 South Africa</li>
-
-
-          <h4>Unlockables</h4>
+          <h3>Unlockables</h3>
           <p>Winning the Champions Tournament with a team will unlock that team for use in Friendlies.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-8">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M12 8m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path>
-                                        <path d="M12 16m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 8</h4>
-                                <p class="text-muted">October 1, 2023 by Chris</p><p>After 2 months of adding teams and tournaments, this month I am back to adding features.</p>
+        </div>
+      </article>
+      <article id="alpha-8" class="rel">
+        <header>
+          <h2>JLR Alpha 8</h2>
+          <p>October 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>After 2 months of adding teams and tournaments, this month I am back to adding features.</p>
           <p>The focus of this release is Management.</p>
-
-          <h4>Game management</h4>
+          <h3>Game management</h3>
           <p>I'm bringing Live Sim to JLR! This is a feature I've been wanting to build for a long time. </p>
-          <p>Live sim means that you can simulate a game while watching the progress. At any point in the 2nd half you
-            can choose to take over control of the game, and influence the end of the match. You can pause and manually
-            progress the Sim. The live Sim shows the result of each phase and which player scored. It also shows
-            possession stats as the game progresses.</p>
-
-          <img src="assets/img/livesim.webp" alt="Live Sim screen." class="img-fluid mt-2">
+          <p>Live sim means that you can simulate a game while watching the progress. At any point in the 2nd half you can choose to take over control of the game, and influence the end of the match. You can pause and manually progress the Sim. The live Sim shows the result of each phase and which player scored. It also shows possession stats as the game progresses.</p>
+          <img src="assets/img/livesim.webp" width="1920" height="1080" alt="Live Sim screen." loading="lazy">
           <p>Live Sim screen.</p>
-
-
-          <h4>Team management</h4>
+          <h3>Team management</h3>
           <p>Want to move Ardie Savea back to 7? Do you think Robbie Henshaw is better at inside centre?</p>
           <p>Now you can select which position the players play.</p>
           <li>For friendly games it changes the player positions for just that game.</li>
-          <li>For tournaments it is saved along with the tournament, so you can change the player positions for multiple
-            games.</li>
+          <li>For tournaments it is saved along with the tournament, so you can change the player positions for multiple games.</li>
           <li>The player stats, and therefore the teams stats, change when a player is moved. </li>
           <p>E.g. if you put a prop on the wing their ratings will drop significantly due to their lack of speed.</p>
           <p>There's nothing stopping you though!</p>
-
-          <img src="assets/img/subs.webp" alt="Select players screen." class="img-fluid mt-2">
+          <img src="assets/img/subs.webp" width="1920" height="1080" alt="Select players screen." loading="lazy">
           <p>Select players screen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-7">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M8 4h8l-4 16"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 7</h4>
-                                <p class="text-muted">September 3, 2023 by Chris</p><p>The World Cup release!</p>
+        </div>
+      </article>
+      <article id="alpha-7" class="rel">
+        <header>
+          <h2>JLR Alpha 7</h2>
+          <p>September 3, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The World Cup release!</p>
           <p>It's September and the World Cup is right around the corner and now you can play it in JLR!</p>
           <p>This release has a massive, 24 new teams!</p>
-          <img src="assets/img/wcteams.webp" alt="World Cup teams." class="img-fluid mt-2">
+          <img src="assets/img/wcteams-2000.webp" width="2000" height="1244" alt="World Cup teams." loading="lazy">
           <p>World Cup teams.</p>
-
           <h3>Release Notes:</h3>
-
-
-          <h4>New teams</h4>
-
+          <h3>New teams</h3>
           <li>Uruguay</li>
           <li>Namibia</li>
           <li>Tonga</li>
@@ -1114,39 +898,26 @@
           <p>All teams have both home and away jerseys.</p>
           <p>I also updated the Tier 1 teams to their World Cup squads.</p>
           <p>Added 14 Auckland Club rugby teams. (Thank you Brad R for all your help!)</p>
-
-          <img src="assets/img/club.webp" alt="Club team select screen." class="img-fluid mt-2">
+          <img src="assets/img/club.webp" width="1920" height="1080" alt="Club team select screen." loading="lazy">
           <p>Club team select screen.</p>
-
-          <h4>New Tournaments</h4>
+          <h3>New Tournaments</h3>
           <li>2023 World Cup</li>
           <li>Auckland Club season</li>
-
-          <h4>Unlocks</h4>
+          <h3>Unlocks</h3>
           <p>Winning the 2023 World Cup unlocks the 2015 World Cup winning NZ team.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-6">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M8 16a4 4 0 1 0 8 0v-1a4 4 0 1 0 -8 0"></path>
-                                        <path d="M16 8a4 4 0 1 0 -8 0v8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 6</h4>
-                                <p class="text-muted">August 1, 2023 by Chris</p><p>The International release!</p>
-          <img src="assets/img/international.webp" alt="International team select screens." class="img-fluid mt-2">
+        </div>
+      </article>
+      <article id="alpha-6" class="rel">
+        <header>
+          <h2>JLR Alpha 6</h2>
+          <p>August 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The International release!</p>
+          <img src="assets/img/international-2000.webp" width="2000" height="1125" alt="International team select screens." loading="lazy">
           <p>International team select screens.</p>
-
           <h3>Release Notes:</h3>
-
-
-          <h4>New teams</h4>
-
+          <h3>New teams</h3>
           <li>Argentina</li>
           <li>Australia</li>
           <li>New Zealand</li>
@@ -1157,213 +928,136 @@
           <li>Italy</li>
           <li>Scotland</li>
           <li>Wales</li>
-
-
-          <h4>New Territories Cups</h4>
+          <h3>New Territories Cups</h3>
           <li>Rugby Championship</li>
           <li>Six Nations</li>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-5">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M8 20h4a4 4 0 1 0 0 -8h-4v-8h8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 5</h4>
-                                <p class="text-muted">July 1, 2023 by Chris</p><p>It's that time again! In this new version I have focussed on Territories Cup mode and unlockables.</p>
-          <img src="assets/img/territoriescup.webp" alt="Territories Cup screen." class="img-fluid mt-2">
+        </div>
+      </article>
+      <article id="alpha-5" class="rel">
+        <header>
+          <h2>JLR Alpha 5</h2>
+          <p>July 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>It's that time again! In this new version I have focussed on Territories Cup mode and unlockables.</p>
+          <img src="assets/img/territoriescup.webp" width="1920" height="1080" alt="Territories Cup screen." loading="lazy">
           <p>Territories Cup screen.</p>
-
           <h3>Release Notes:</h3>
-
-
-          <h4>Territories Cup</h4>
+          <h3>Territories Cup</h3>
           <p>Added all Original Territories Cup tournaments.</p>
-
           <li>American Cup</li>
           <li>Asian Cup</li>
           <li>Five Nations</li>
           <li>Pacific Cup</li>
-          <li>Tri Nations</li>
-          <br>
+          <li>Tri Nations</li><br>
           <p>Added a selection of new Derby Cup tournaments.</p>
-
           <li>East Australian Cup</li>
           <li>London Cup</li>
           <li>South Island Cup</li>
           <li>Super City Cup</li>
           <li>Pacific Island Cup</li>
-
-
-          <h4>Unlocks</h4>
-
+          <h3>Unlocks</h3>
           <li>Winning an NPC, Premiership or Super Rugby tournament now unlocks a special team.</li>
           <li>Winning all Territories Cups unlocks the Special and Extra Cups (like the original game)</li>
-          <li>Winning the Special or Extra Cups unlocks the team you played as. You can use these teams in friendlies.
-          </li>
-          <li>This means you can unlock Team Lomu & Rage All Stars to play as in friendlies!</li>
-
-          <h4>Save and load</h4>
-
+          <li>Winning the Special or Extra Cups unlocks the team you played as. You can use these teams in friendlies. </li>
+          <li>This means you can unlock Team Lomu &amp; Rage All Stars to play as in friendlies!</li>
+          <h3>Save and load</h3>
           <li>Updated loading tournaments to show progress in save file.</li>
           <li>Unlocks persist between play sessions.</li>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-4">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M15 20v-15l-8 11h10"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 4</h4>
-                                <p class="text-muted">June 1, 2023 by Chris</p><p>The new feature in this release is Classic Matches!</p>
-
+        </div>
+      </article>
+      <article id="alpha-4" class="rel">
+        <header>
+          <h2>JLR Alpha 4</h2>
+          <p>June 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The new feature in this release is Classic Matches!</p>
           <h3>Release Notes:</h3>
-
-
-          <h4>New teams</h4>
-
+          <h3>New teams</h3>
           <li>6 Australian and Fijian Super Rugby teams.</li>
           <li>4 special teams only available in Classic Match mode for now.</li>
-
-          <h4>Classic Match</h4>
-
+          <h3>Classic Match</h3>
           <li>Reimplemented the 8 Classic Matches from the original game.</li>
           <li>Added 8 new Classic Matches.</li>
           <li>Added the ability to unlock Classic Matches by completing the first 4.</li>
           <li>Supports saving your progress.</li>
-
-          <img src="assets/img/classic.webp" alt="Classic match screen." class="img-fluid mt-2">
+          <img src="assets/img/classic.webp" width="1920" height="1080" alt="Classic match screen." loading="lazy">
           <p>Classic match screen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-3">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M12 12a4 4 0 1 0 -4 -4"></path>
-                                        <path d="M8 16a4 4 0 1 0 4 -4"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 3</h4>
-                                <p class="text-muted">May 1, 2023 by Chris</p><p>The focus of this release has been Tournaments! 🏆🏆🏆🏆</p>
-
+        </div>
+      </article>
+      <article id="alpha-3" class="rel">
+        <header>
+          <h2>JLR Alpha 3</h2>
+          <p>May 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The focus of this release has been Tournaments! 🏆🏆🏆🏆</p>
           <h3>Release Notes:</h3>
-
-          <h4>Tournaments 🏆</h4>
-
+          <h3>Tournaments 🏆</h3>
           <li>Premiership</li>
-          <uL>
+          <ul>
             <li>11 teams</li>
-            <li>Semifinals & Final</li>
-          </uL>
-
+            <li>Semifinals &amp; Final</li>
+          </ul>
           <li>NPC</li>
-          <uL>
+          <ul>
             <li>2 pools of 7 teams each.</li>
-            <li>Quarterfinals, Semis & Final.</li>
-          </uL>
-
+            <li>Quarterfinals, Semis &amp; Final.</li>
+          </ul>
           <li>1995 World Cup</li>
-          <uL>
+          <ul>
             <li>4 pools of 4 teams</li>
-            <li>Quarterfinals, Semis & Final.</li>
-          </uL>
-
+            <li>Quarterfinals, Semis &amp; Final.</li>
+          </ul>
           <li>Supports single player, multiplayer or no players (e.g. simulate a season)</li>
           <li>Multiplayer allows as many players as there are teams in the tournament.</li>
-          <li>Non player matches are simulated. Simulation is random and the odds are based off of the team stats of
-            Possession, Attack and Defense. Which are based off player attributes.</li>
+          <li>Non player matches are simulated. Simulation is random and the odds are based off of the team stats of Possession, Attack and Defense. Which are based off player attributes.</li>
           <li>Ability to view upcoming and past fixtures.</li>
           <li>Ability to view the points tables.</li>
           <li>Supports saving the tournament to continue at a later date.</li>
-
-
-          <h4>New teams</h4>
-
+          <h3>New teams</h3>
           <li>11 new teams from the English Premiership.</li>
           <li>Updated the player stats of the Super Rugby and NPC teams to be relative to the Premiership teams.</li>
-
-          <img src="assets/img/tournament.webp" alt="Tournament overview screen." class="img-fluid mt-2">
+          <img src="assets/img/tournament.webp" width="1920" height="1080" alt="Tournament overview screen." loading="lazy">
           <p>Tournament overview screen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-2">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M8 8a4 4 0 1 1 8 0c0 1.098 -.564 2.025 -1.159 2.815l-6.841 9.185h8"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 2</h4>
-                                <p class="text-muted">April 1, 2023 by Chris</p><p>The focus of this release has been the controllers 🎮🎮.</p>
-
+        </div>
+      </article>
+      <article id="alpha-2" class="rel">
+        <header>
+          <h2>JLR Alpha 2</h2>
+          <p>April 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The focus of this release has been the controllers 🎮🎮.</p>
           <h3>Release Notes:</h3>
-
-          <h4>Local Multiplayer</h4>
-
+          <h3>Local Multiplayer</h3>
           <li>Support for 2 players. </li>
           <li>New screen to selection which team each player is controlling. </li>
           <li>Support for controlling the same team/ co-op.</li>
-
-
-
-
-          <h4>Controller</h4>
-
+          <h3>Controller</h3>
           <li>Support for a wider range of controllers. </li>
           <li>Automatically detects and configures the controller type. </li>
           <li>Fixed issue where controller would not work while Steam was running.</li>
           <li>Updated settings page to show what controllers are connected.</li>
-          <li>Controller buttons setting now only changes the look of the buttons that appear on-screen and on the
-            loading pages. This setting will update automatically when possible.</li>
-
-          <h4>New teams</h4>
-
+          <li>Controller buttons setting now only changes the look of the buttons that appear on-screen and on the loading pages. This setting will update automatically when possible.</li>
+          <h3>New teams</h3>
           <li>14 New Zealand NPC teams have been added. </li>
           <li>Team Patreon.</li>
-
-          <img src="assets/img/controller.webp" alt="New player select screen." class="img-fluid mt-2">
+          <img src="assets/img/controller.webp" width="1920" height="1080" alt="New player select screen." loading="lazy">
           <p>New player select screen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card border-light border-1 d-flex justify-content-center p-4">
-                        <div class="card-body">
-                            <div>
-                                <div class="bs-icon-lg bs-icon-rounded bs-icon-secondary d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block mb-4 bs-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-number-1">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M13 20v-16l-5 5"></path>
-                                    </svg></div>
-                                <h4 class="fw-bold">JLR Alpha 1</h4>
-                                <p class="text-muted">March 1, 2023 by Chris</p><p>The first release of the JLR mod. This is an exciting day for me. Hopefully for you too.</p>
-
-          <p>Because this is a mod and not a new game, it preserves what made the game great: the beloved commentary and
-            the fast and simple gameplay. While enhancing a few features that were stuck in 1997: the ability to play on
-            modern PCs, the teams, players and the limited menu system.</p>
-
-
+        </div>
+      </article>
+      <article id="alpha-1" class="rel">
+        <header>
+          <h2>JLR Alpha 1</h2>
+          <p>March 1, 2023 by Chris</p>
+        </header>
+        <div class="prose">
+          <p>The first release of the JLR mod. This is an exciting day for me. Hopefully for you too.</p>
+          <p>Because this is a mod and not a new game, it preserves what made the game great: the beloved commentary and the fast and simple gameplay. While enhancing a few features that were stuck in 1997: the ability to play on modern PCs, the teams, players and the limited menu system.</p>
           <h3>Release Notes:</h3>
-
-          <h4>Key features:</h4>
-
+          <h3>Key features:</h3>
           <li>NZ based Super Rugby 2023 teams and players.</li>
           <li>Updated jerseys home and away.</li>
           <li>Updated players: Name, appearance and player stats.</li>
@@ -1372,70 +1066,30 @@
           <li>Modern controller support (Xbox and PS4)</li>
           <li>Better team select which shows team ratings and gives the ability to select the jersey colours.</li>
           <li>Better match presentation. Pre match player lineups, settings editor, shows controls on game load.</li>
-
-          <img src="assets/img/teamselect.webp" alt="New team select screen." class="img-fluid mt-2">
+          <img src="assets/img/teamselect.webp" width="1920" height="1080" alt="New team select screen." loading="lazy">
           <p>New team select screen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+          <h3>Early Access</h3>
+          <p>Patreon members get access to the latest version 3 months early! Stay up to date with the latest team line-ups and new features.</p>
+          <a href="https://www.patreon.com/bePatron?u=89221784">Become a Patron </a>
+          <img src="assets/img/illustrations/lei-ben1.webp" width="1228" height="768" alt="Leinster vs Benetton" loading="lazy">
         </div>
-    </section>
-    <section class="py-4 py-xl-5">
-        <div class="container">
-            <div class="bg-primary border rounded border-0 border-primary overflow-hidden">
-                <div class="row g-0">
-                    <div class="col-md-6 d-flex flex-column justify-content-center">
-                        <div class="text-white p-4 p-md-5">
-                            <h2 class="fw-bold mb-3">Early Access</h2>
-                            <p class="mb-4">Patreon members get access to the latest version 3 months early! Stay up to date with the latest team line-ups and new features.</p>
-                            <div class="my-3"><a class="btn btn-secondary me-2 mt-2" role="button" href="https://www.patreon.com/bePatron?u=89221784">Become a Patron&nbsp;<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-brand-patreon-filled">
-                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                        <path d="M7.462 3.1c2.615 -1.268 6.226 -1.446 9.063 -.503c2.568 .853 4.471 3.175 4.475 5.81c.004 3.061 -1.942 5.492 -4.896 6.243c-1.693 .43 -2.338 .75 -2.942 1.582c-.238 .328 -.45 .745 -.796 1.533l-.22 .5c-1.146 2.601 -2.156 3.762 -4.236 3.735c-2.232 -.03 -3.603 -1.742 -4.313 -4.48c-.458 -1.768 -.617 -3.808 -.594 -5.876c.044 -3.993 1.42 -7.072 4.46 -8.545z" stroke-width="0" fill="currentColor"></path>
-                                    </svg></a></div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 order-first order-md-last" style="min-height: 250px;"><img class="w-100 h-100 fit-contain pt-5 pt-md-0" src="assets/img/illustrations/lei-ben1.webp"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer>
-        <div class="container py-4 py-lg-5">
-            <div class="row row-cols-2 row-cols-md-4">
-                <div class="col-12 col-md-3">
-                    <div class="fw-bold d-flex align-items-center mb-2"><span><img src="assets/img/JLR_Logo_Black_Half.png" width="80" height="17"></span></div>
-                    <p class="text-muted">We just love rugby.</p>
-                </div>
-            </div>
-            <hr>
-            <div class="text-muted d-flex justify-content-between align-items-center pt-3">
-                <p class="mb-0">Copyright © Just Love Rugby Limited</p>
-                <ul class="list-inline mb-0">
-                    <li class="list-inline-item"><a href="https://www.patreon.com/JLR"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-brand-patreon-filled">
-                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                <path d="M7.462 3.1c2.615 -1.268 6.226 -1.446 9.063 -.503c2.568 .853 4.471 3.175 4.475 5.81c.004 3.061 -1.942 5.492 -4.896 6.243c-1.693 .43 -2.338 .75 -2.942 1.582c-.238 .328 -.45 .745 -.796 1.533l-.22 .5c-1.146 2.601 -2.156 3.762 -4.236 3.735c-2.232 -.03 -3.603 -1.742 -4.313 -4.48c-.458 -1.768 -.617 -3.808 -.594 -5.876c.044 -3.993 1.42 -7.072 4.46 -8.545z" stroke-width="0" fill="currentColor"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://www.threads.net/@jlrugbynz"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-threads">
-                                <path d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948.591.621.928 1.509 1.005 2.644.328.138.63.299.905.484 1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.217 6.217 0 0 0-1.528-.161"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://twitter.com/jlrugbynz"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-twitter-x">
-                                <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865l8.875 11.633Z"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://www.instagram.com/jlrugbynz/"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-instagram">
-                                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://www.reddit.com/user/jlrugbynz/"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-reddit">
-                                <path d="M6.167 8a.831.831 0 0 0-.83.83c0 .459.372.84.83.831a.831.831 0 0 0 0-1.661m1.843 3.647c.315 0 1.403-.038 1.976-.611a.232.232 0 0 0 0-.306.213.213 0 0 0-.306 0c-.353.363-1.126.487-1.67.487-.545 0-1.308-.124-1.671-.487a.213.213 0 0 0-.306 0 .213.213 0 0 0 0 .306c.564.563 1.652.61 1.977.61zm.992-2.807c0 .458.373.83.831.83.458 0 .83-.381.83-.83a.831.831 0 0 0-1.66 0z"></path>
-                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.828-1.165c-.315 0-.602.124-.812.325-.801-.573-1.9-.945-3.121-.993l.534-2.501 1.738.372a.83.83 0 1 0 .83-.869.83.83 0 0 0-.744.468l-1.938-.41a.203.203 0 0 0-.153.028.186.186 0 0 0-.086.134l-.592 2.788c-1.24.038-2.358.41-3.17.992-.21-.2-.496-.324-.81-.324a1.163 1.163 0 0 0-.478 2.224c-.02.115-.029.23-.029.353 0 1.795 2.091 3.256 4.669 3.256 2.577 0 4.668-1.451 4.668-3.256 0-.114-.01-.238-.029-.353.401-.181.688-.592.688-1.069 0-.65-.525-1.165-1.165-1.165z"></path>
-                            </svg></a></li>
-                </ul>
-            </div>
-        </div>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/startup-modern.js"></script>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div>
+      <img src="assets/img/JLR_Logo_Black.png" width="328" height="68" alt="JLR">
+      <p>We just love rugby.</p>
+    </div>
+    <nav aria-label="Social">
+      <a href="https://www.patreon.com/JLR">Patreon</a>
+      <a href="https://www.threads.net/@jlrugbynz">Threads</a>
+      <a href="https://twitter.com/jlrugbynz">X</a>
+      <a href="https://www.instagram.com/jlrugbynz/">Instagram</a>
+      <a href="https://www.reddit.com/user/jlrugbynz/">Reddit</a>
+    </nav>
+    <p>Copyright © Just Love Rugby Limited</p>
+  </footer>
+  <script src="assets/js/site.js"></script>
 </body>
-
 </html>
