@@ -1,18 +1,15 @@
 <!DOCTYPE html>
-<html data-bs-theme="light" lang="en">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>Install JLR Next on Steam Deck</title>
-    <meta name="description" content="How to install JLR Next on Steam Deck: download the files, add the game to Steam, load the original game files and fix common problems.">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/JLR16.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/JLR32.png">
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Work+Sans&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/bs-theme-overrides.css">
-<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install JLR Next on Steam Deck</title>
+  <meta name="description" content="How to install JLR Next on Steam Deck: download the files, add the game to Steam, load the original game files and fix common problems.">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/JLR16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/JLR32.png">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-97ZLZ0GQJX"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -21,239 +18,168 @@
 
   gtag('config', 'G-97ZLZ0GQJX');
 </script>
-    <style>code { color: inherit; background: var(--bs-gray-200); padding: .1em .35em; border-radius: 4px; }</style>
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-md fixed-top navbar-shrink py-3 navbar-light" id="mainNav">
-        <div class="container"><a class="navbar-brand d-flex align-items-center" href="/"><span><img width="164" height="84" src="assets/img/JLR_Logo_Black.png" style="height: 34px;width: 164px;"></span></a><button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navcol-1"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navcol-1">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="support.html">Support</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul><a class="btn btn-primary shadow" role="button" href="download.html">Download</a>
-            </div>
-        </div>
+  <header class="top">
+    <a class="logo" href="/">
+    <img src="assets/img/JLR_Logo_Black.png" width="328" height="68" alt="JLR"></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="support.html" aria-current="true">Support</a>
+      <a href="contact.html">Contact</a>
     </nav>
-    <section class="py-5 mt-5">
-        <div class="container py-5">
-            <div class="row">
-                <div class="col-md-8 col-xl-6 text-center mx-auto">
-                    <h1 class="display-6 fw-bold mb-4">Install JLR Next on Steam Deck</h1>
-                    <p class="text-muted mb-5">A step-by-step guide to getting <strong>JLR Next</strong> up and running on your Steam Deck.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 mx-auto" style="overflow-wrap: anywhere;">
-<div class="mb-5">
-<h2 class="h4 fw-bold mb-3">Quick Start</h2>
-<ol>
-<li>In Desktop Mode, download the JLR Next Steam Deck zip from Patreon, and the original game zip (keep it zipped).</li>
-<li>Extract the JLR Next zip.</li>
-<li>In Steam, add <code>JLR.x86_64</code> as a non-Steam game.</li>
-<li>Open it from Gaming Mode, then choose <strong>Load Game Files</strong> and pick the original game zip.</li>
-</ol>
-<p class="text-muted mb-0">The detailed steps are below.</p>
-</div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">Before You Start</h2>
-                      <ul>
-                        <li>
-                          <strong>A Steam Deck</strong> with at least <strong>750 MB</strong> of free storage space.
-                        </li>
-                        <li>
-                          <strong>Optional (recommended):</strong> A keyboard and mouse connected to your Steam Deck &mdash;
-                          it makes the Desktop Mode setup much easier.
-                        </li>
-                      </ul>
-                      <div class="alert alert-secondary mt-3 mb-0">
-                        <strong>Desktop Mode controls tip:</strong> If you aren't using a mouse and keyboard in Desktop Mode,
-                        the <strong>right trackpad</strong> moves the mouse, <strong>R2</strong> is left-click, and
-                        <strong>L2</strong> is right-click. Press <strong>STEAM + X</strong> anytime if you need the on-screen keyboard.
-                      </div>
-                    
-                    </div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">1. Switch to Desktop Mode</h2>
-                      <ol>
-                        <li>Press the <strong>STEAM</strong> button (or hold the <strong>Power</strong> button).</li>
-                        <li>Select <strong>Power</strong> &rarr; <strong>Switch to Desktop</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/desktop.webp" width="820" height="513" loading="lazy" alt="Steam Deck desktop with the Return to Gaming Mode and Steam shortcuts"></li>
-                      </ol>
-                    
-                    </div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">2. Download and Extract the Files</h2>
-                      <ol>
-                        <li>
-                          Open <strong>Firefox</strong> (or your preferred browser) in Desktop Mode and go to
-                          <a href="https://www.patreon.com/JLR" target="_blank" rel="noopener noreferrer">https://www.patreon.com/JLR</a>.
-                        </li>
-                        <li>
-                          Download the JLR Next Steam Deck zip (<code>JLR-Next-&lt;version&gt;-SteamDeck.zip</code>).
-                          It will usually save to <code>Home &rarr; Downloads</code>.
-                        </li>
-                        <li>
-                          Download the original <em>Jonah Lomu Rugby</em> game files from
-                          <a href="https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip" target="_blank" rel="noopener noreferrer">https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip</a>
-                          (or use your own copy) &mdash; <strong>do not unzip this file!</strong> Leave it somewhere easy to find like
-                          <code>Downloads</code>.
-                        </li>
-                        <li>Open <strong>Dolphin</strong> (the blue folder icon on the bottom taskbar) and go to <code>Downloads</code>.</li>
-                        <li>
-                          Right-click (<strong>L2</strong>) the JLR Next zip file and choose
-                          <strong>Extract</strong> &rarr; <strong>Extract archive here, autodetect subfolder</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/extract.webp" width="820" height="513" loading="lazy" alt="Dolphin menu with Extract archive here, autodetect subfolder highlighted"></li>
-                        <li>
-                          <em>(Recommended)</em> Move the extracted JLR Next folder somewhere permanent so you don't accidentally
-                          delete it later (for example, create a <code>Games</code> folder in <code>Home</code> and move it there).
-                          <ul>
-                            <li>
-                              <em>Updating from an earlier version?</em> You can replace your old JLR folder with the new one.
-                              Your saves and edits are stored separately in
-                              <code>~/.config/unity3d/Just Love Rugby Limited/JLR/Saves</code>, so they will carry over automatically.
-                            </li>
-                          </ul>
-                        </li>
-                      </ol>
-                    
-                    </div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">
-                        3. Back Up Your Saves
-                        <span class="fs-6 fw-normal text-muted">(if updating from an earlier version)</span>
-                      </h2>
-                      <ol>
-                        <li>In <strong>Dolphin</strong>, show hidden folders by clicking the <strong>&#9776;</strong> menu in the top-right corner and checking <strong>Show Hidden Files</strong>.</li>
-                        <li>
-                          Navigate to:
-                          <div class="bg-light rounded p-3 my-2 font-monospace small">Home &rarr; .config &rarr; unity3d &rarr; Just Love Rugby Limited &rarr; JLR</div>
-                        </li>
-                        <li>
-                          Right-click (<strong>L2</strong>) the <code>Saves</code> folder, select <strong>Copy</strong>,
-                          and paste a backup copy somewhere safe (such as your <code>Desktop</code> or <code>Documents</code> folder).
-                        </li>
-                      </ol>
-                    
-                    </div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">4. Add JLR Next to Steam</h2>
-                      <div class="alert alert-warning">
-                        <strong>Important:</strong> Always launch JLR Next through <strong>Steam</strong> (ideally from Gaming Mode)
-                        so the Steam Deck's built-in controls work properly. Running it directly in Desktop Mode without Steam
-                        is not supported for controls.
-                      </div>
-                      <ol>
-                        <li>Still in Desktop Mode, open <strong>Steam</strong>.</li>
-                        <li>In the top-left menu bar, click <strong>Games</strong> &rarr; <strong>Add a Non-Steam Game to My Library...</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/add-non-steam-game.webp" width="820" height="513" loading="lazy" alt="Steam Games menu with Add a Non-Steam Game to My Library highlighted"></li>
-                        <li>Click <strong>Browse...</strong>.</li>
-                        <li>
-                          At the bottom of the file picker, change <strong>File type</strong> (Filter) from
-                          <code>Applications</code> to <strong>All Files</strong>
-                          <span class="text-muted">(otherwise <code>JLR.x86_64</code> won't appear)</span>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/file-type-all-files.webp" width="820" height="513" loading="lazy" alt="File picker with the filter set to All Files"></li>
-                        <li>Browse to your extracted JLR Next folder, select <strong><code>JLR.x86_64</code></strong>, and click <strong>Open</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/select-jlr.webp" width="820" height="513" loading="lazy" alt="JLR.x86_64 selected in the extracted JLR Next folder"></li>
-                        <li>Click <strong>Add Selected Programs</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/add-selected.webp" width="820" height="513" loading="lazy" alt="JLR.x86_64 ticked in the Add Non-Steam Game window"></li>
-                        <li>
-                          <em>(Optional)</em> Find <code>JLR.x86_64</code> in your Steam Library, right-click it &rarr;
-                          <strong>Properties</strong>, and rename it to <strong>JLR Next</strong> (or whatever you like) so it looks tidy in Gaming Mode.
-                        </li>
-                        <li>
-                          <strong>Leave Proton turned OFF:</strong> Under <strong>Properties &rarr; Compatibility</strong>,
-                          make sure <em>Force the use of a specific Steam Play compatibility tool</em> is <strong>unchecked</strong>.
-                        </li>
-                      </ol>
-                    
-                    </div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">5. Return to Gaming Mode, Launch &amp; Load Game Files</h2>
-                      <ol>
-                        <li>Double-click the <strong>Return to Gaming Mode</strong> shortcut on the desktop.</li>
-                        <li>Go to <strong>Library</strong> &rarr; <strong>Non-Steam</strong>, select <strong>JLR Next</strong>, and press <strong>Play</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/start-screen.webp" width="820" height="513" loading="lazy" alt="JLR Next start screen"></li>
-                        <li>
-                          <strong>Check your controls:</strong> Your Steam Deck's built-in controls should work right away in both
-                          the menus and matches (listed as <strong>"Steam Deck"</strong> for Player 1, no keyboard required).
-                        </li>
-                        <li>
-                          <strong>Load your original game files (one-time setup):</strong>
-                          <ul>
-                            <li>On first launch, the game modes will be disabled until you load the original game files.</li>
-                            <li>Select <strong>Load Game Files</strong>, browse to where you saved <code>Jonah_Lomu_Rugby_1998.zip</code> (still zipped!), and click <strong>Open</strong>.<img class="img-fluid rounded border d-block mt-2 mb-3" src="assets/img/steam-deck/load-game-files.webp" width="820" height="513" loading="lazy" alt="Selecting Jonah_Lomu_Rugby_1998.zip in the Downloads folder"></li>
-                            <li><strong>Wait about 10 seconds</strong> &mdash; it can take a moment to load.</li>
-                            <li>Once loaded, <strong>Load Game Files</strong> will disappear and the game modes will unlock.</li>
-                          </ul>
-                        </li>
-                        <li>
-                          <strong>You're all set!</strong> You only need to load the game files once. For every session after this,
-                          just launch <strong>JLR Next</strong> from Gaming Mode and jump straight into a match.
-                        </li>
-                      </ol>
-                    
-                    </div>
-                    <div class="mb-5">
-                      <h2 class="h4 fw-bold mb-3">Quick Troubleshooting</h2>
-                      <ul>
-                        <li>
-                          <strong>I can't see <code>JLR.x86_64</code> in Steam's Browse window:</strong>
-                          Make sure the file filter dropdown at the bottom of the window is set to <strong>All Files</strong>.
-                        </li>
-                        <li>
-                          <strong>The game won't start:</strong>
-                          <ol>
-                            <li>Check <strong>Properties &rarr; Compatibility</strong> in Steam and make sure Proton is <strong>disabled</strong>.</li>
-                            <li>In Dolphin, right-click <code>JLR.x86_64</code> &rarr; <strong>Properties &rarr; Permissions</strong> and make sure <strong>Is executable</strong> is ticked.</li>
-                          </ol>
-                        </li>
-                        <li>
-                          <strong>Controls aren't responding in the menus:</strong>
-                          Make sure you launched the game through <strong>Steam</strong> (Gaming Mode), not by double-clicking the file directly in Dolphin.
-                          If needed, exit the game and check the Steam controller configuration for JLR Next.
-                        </li>
-                        <li>
-                          <strong>Something seems stuck after loading the game files:</strong>
-                          Exit JLR Next completely and relaunch it.
-                        </li>
-                      </ul>
-                    
-                    </div>
-                </div>
-            </div>
+    <a class="btn" href="download.html">Download</a>
+  </header>
+  <main class="doc">
+    <div class="head">
+      <h1>Install JLR Next on Steam Deck</h1>
+      <p>A step-by-step guide to getting <strong>JLR Next</strong> up and running on your Steam Deck.</p>
+      <nav class="plat" aria-label="Install guides">
+        <a href="windows.html">Windows</a>
+        <a href="mac.html">Mac</a>
+        <a href="steam-deck.html" aria-current="page">Steam Deck</a>
+      </nav>
+    </div>
+    <aside class="toc" aria-label="On this page">
+      <ul>
+        <li><a href="#quick-start">Quick Start</a></li>
+        <li><a href="#before-you-start">Before You Start</a></li>
+        <li><a href="#switch-to-desktop-mode">1. Switch to Desktop Mode</a></li>
+        <li><a href="#download-and-extract-the-files">2. Download and Extract the Files</a></li>
+        <li><a href="#back-up-your-saves">3. Back Up Your Saves</a></li>
+        <li><a href="#add-jlr-next-to-steam">4. Add JLR Next to Steam</a></li>
+        <li><a href="#return-to-gaming-mode-launch-load-game-files">5. Return to Gaming Mode, Launch &amp; Load Game Files</a></li>
+        <li><a href="#quick-troubleshooting">Quick Troubleshooting</a></li>
+      </ul>
+    </aside>
+    <div class="col guide">
+      <section id="quick-start" class="plain">
+        <h2>Quick Start</h2>
+        <div class="prose">
+          <ol>
+            <li>In Desktop Mode, download the JLR Next Steam Deck zip from Patreon, and the original game zip (keep it zipped).</li>
+            <li>Extract the JLR Next zip.</li>
+            <li>In Steam, add <code>JLR.x86_64</code> as a non-Steam game.</li>
+            <li>Open it from Gaming Mode, then choose <strong>Load Game Files</strong> and pick the original game zip.</li>
+          </ol>
+          <p>The detailed steps are below.</p>
         </div>
-    </section>
-    <footer>
-        <div class="container py-4 py-lg-5">
-            <div class="row row-cols-2 row-cols-md-4">
-                <div class="col-12 col-md-3">
-                    <div class="fw-bold d-flex align-items-center mb-2"><span><img src="assets/img/JLR_Logo_Black_Half.png" width="80" height="17"></span></div>
-                    <p class="text-muted">We just love rugby.</p>
-                </div>
-            </div>
-            <hr>
-            <div class="text-muted d-flex justify-content-between align-items-center pt-3">
-                <p class="mb-0">Copyright © Just Love Rugby Limited</p>
-                <ul class="list-inline mb-0">
-                    <li class="list-inline-item"><a href="https://www.patreon.com/JLR"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-brand-patreon-filled">
-                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-                                <path d="M7.462 3.1c2.615 -1.268 6.226 -1.446 9.063 -.503c2.568 .853 4.471 3.175 4.475 5.81c.004 3.061 -1.942 5.492 -4.896 6.243c-1.693 .43 -2.338 .75 -2.942 1.582c-.238 .328 -.45 .745 -.796 1.533l-.22 .5c-1.146 2.601 -2.156 3.762 -4.236 3.735c-2.232 -.03 -3.603 -1.742 -4.313 -4.48c-.458 -1.768 -.617 -3.808 -.594 -5.876c.044 -3.993 1.42 -7.072 4.46 -8.545z" stroke-width="0" fill="currentColor"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://www.threads.net/@jlrugbynz"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-threads">
-                                <path d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948.591.621.928 1.509 1.005 2.644.328.138.63.299.905.484 1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.217 6.217 0 0 0-1.528-.161"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://twitter.com/jlrugbynz"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-twitter-x">
-                                <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865l8.875 11.633Z"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://www.instagram.com/jlrugbynz/"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-instagram">
-                                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"></path>
-                            </svg></a></li>
-                    <li class="list-inline-item"><a href="https://www.reddit.com/user/jlrugbynz/"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" class="bi bi-reddit">
-                                <path d="M6.167 8a.831.831 0 0 0-.83.83c0 .459.372.84.83.831a.831.831 0 0 0 0-1.661m1.843 3.647c.315 0 1.403-.038 1.976-.611a.232.232 0 0 0 0-.306.213.213 0 0 0-.306 0c-.353.363-1.126.487-1.67.487-.545 0-1.308-.124-1.671-.487a.213.213 0 0 0-.306 0 .213.213 0 0 0 0 .306c.564.563 1.652.61 1.977.61zm.992-2.807c0 .458.373.83.831.83.458 0 .83-.381.83-.83a.831.831 0 0 0-1.66 0z"></path>
-                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.828-1.165c-.315 0-.602.124-.812.325-.801-.573-1.9-.945-3.121-.993l.534-2.501 1.738.372a.83.83 0 1 0 .83-.869.83.83 0 0 0-.744.468l-1.938-.41a.203.203 0 0 0-.153.028.186.186 0 0 0-.086.134l-.592 2.788c-1.24.038-2.358.41-3.17.992-.21-.2-.496-.324-.81-.324a1.163 1.163 0 0 0-.478 2.224c-.02.115-.029.23-.029.353 0 1.795 2.091 3.256 4.669 3.256 2.577 0 4.668-1.451 4.668-3.256 0-.114-.01-.238-.029-.353.401-.181.688-.592.688-1.069 0-.65-.525-1.165-1.165-1.165z"></path>
-                            </svg></a></li>
-                </ul>
-            </div>
+      </section>
+      <section id="before-you-start" class="plain">
+        <h2>Before You Start</h2>
+        <div class="prose">
+          <ul>
+            <li> <strong>A Steam Deck</strong> with at least <strong>750 MB</strong> of free storage space. </li>
+            <li> <strong>Optional (recommended):</strong> A keyboard and mouse connected to your Steam Deck — it makes the Desktop Mode setup much easier. </li>
+          </ul>
+          <div class="tip"><strong>Desktop Mode controls tip:</strong> If you aren't using a mouse and keyboard in Desktop Mode, the <strong>right trackpad</strong> moves the mouse, <strong>R2</strong> is left-click, and <strong>L2</strong> is right-click. Press <strong>STEAM + X</strong> anytime if you need the on-screen keyboard.
+          </div>
         </div>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/startup-modern.js"></script>
+      </section>
+      <section id="switch-to-desktop-mode" class="step">
+        <h2>1. Switch to Desktop Mode</h2>
+        <div class="prose">
+          <ol>
+            <li>Press the <strong>STEAM</strong> button (or hold the <strong>Power</strong> button).</li>
+            <li>Select <strong>Power</strong> → <strong>Switch to Desktop</strong>.<img src="assets/img/steam-deck/desktop.webp" width="820" height="513" alt="Steam Deck desktop with the Return to Gaming Mode and Steam shortcuts" loading="lazy"></li>
+          </ol>
+        </div>
+      </section>
+      <section id="download-and-extract-the-files" class="step">
+        <h2>2. Download and Extract the Files</h2>
+        <div class="prose">
+          <ol>
+            <li> Open <strong>Firefox</strong> (or your preferred browser) in Desktop Mode and go to <a href="https://www.patreon.com/JLR">https://www.patreon.com/JLR</a>. </li>
+            <li> Download the JLR Next Steam Deck zip (<code>JLR-Next-&lt;version&gt;-SteamDeck.zip</code>). It will usually save to <code>Home → Downloads</code>. </li>
+            <li> Download the original <em>Jonah Lomu Rugby</em> game files from <a href="https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip">https://archive.org/download/msdos_Jonah_Lomu_Rugby_1998/Jonah_Lomu_Rugby_1998.zip</a> (or use your own copy) — <strong>do not unzip this file!</strong> Leave it somewhere easy to find like <code>Downloads</code>. </li>
+            <li>Open <strong>Dolphin</strong> (the blue folder icon on the bottom taskbar) and go to <code>Downloads</code>.</li>
+            <li> Right-click (<strong>L2</strong>) the JLR Next zip file and choose <strong>Extract</strong> → <strong>Extract archive here, autodetect subfolder</strong>.<img src="assets/img/steam-deck/extract.webp" width="820" height="513" alt="Dolphin menu with Extract archive here, autodetect subfolder highlighted" loading="lazy"></li>
+            <li> <em>(Recommended)</em> Move the extracted JLR Next folder somewhere permanent so you don't accidentally delete it later (for example, create a <code>Games</code> folder in <code>Home</code> and move it there).
+            <ul>
+              <li> <em>Updating from an earlier version?</em> You can replace your old JLR folder with the new one. Your saves and edits are stored separately in <code>~/.config/unity3d/Just Love Rugby Limited/JLR/Saves</code>, so they will carry over automatically. </li>
+            </ul> </li>
+          </ol>
+        </div>
+      </section>
+      <section id="back-up-your-saves" class="step">
+        <h2>3. Back Up Your Saves <span class="soft">(if updating from an earlier version)</span></h2>
+        <div class="prose">
+          <ol>
+            <li>In <strong>Dolphin</strong>, show hidden folders by clicking the <strong>☰</strong> menu in the top-right corner and checking <strong>Show Hidden Files</strong>.</li>
+            <li> Navigate to:
+            <div class="path">Home → .config → unity3d → Just Love Rugby Limited → JLR
+            </div> </li>
+            <li> Right-click (<strong>L2</strong>) the <code>Saves</code> folder, select <strong>Copy</strong>, and paste a backup copy somewhere safe (such as your <code>Desktop</code> or <code>Documents</code> folder). </li>
+          </ol>
+        </div>
+      </section>
+      <section id="add-jlr-next-to-steam" class="step">
+        <h2>4. Add JLR Next to Steam</h2>
+        <div class="prose">
+          <div class="tip"><strong>Important:</strong> Always launch JLR Next through <strong>Steam</strong> (ideally from Gaming Mode) so the Steam Deck's built-in controls work properly. Running it directly in Desktop Mode without Steam is not supported for controls.
+          </div>
+          <ol>
+            <li>Still in Desktop Mode, open <strong>Steam</strong>.</li>
+            <li>In the top-left menu bar, click <strong>Games</strong> → <strong>Add a Non-Steam Game to My Library...</strong>.<img src="assets/img/steam-deck/add-non-steam-game.webp" width="820" height="513" alt="Steam Games menu with Add a Non-Steam Game to My Library highlighted" loading="lazy"></li>
+            <li>Click <strong>Browse...</strong>.</li>
+            <li> At the bottom of the file picker, change <strong>File type</strong> (Filter) from <code>Applications</code> to <strong>All Files</strong> <span class="soft">(otherwise <code>JLR.x86_64</code> won't appear)</span>.<img src="assets/img/steam-deck/file-type-all-files.webp" width="820" height="513" alt="File picker with the filter set to All Files" loading="lazy"></li>
+            <li>Browse to your extracted JLR Next folder, select <strong><code>JLR.x86_64</code></strong>, and click <strong>Open</strong>.<img src="assets/img/steam-deck/select-jlr.webp" width="820" height="513" alt="JLR.x86_64 selected in the extracted JLR Next folder" loading="lazy"></li>
+            <li>Click <strong>Add Selected Programs</strong>.<img src="assets/img/steam-deck/add-selected.webp" width="820" height="513" alt="JLR.x86_64 ticked in the Add Non-Steam Game window" loading="lazy"></li>
+            <li> <em>(Optional)</em> Find <code>JLR.x86_64</code> in your Steam Library, right-click it → <strong>Properties</strong>, and rename it to <strong>JLR Next</strong> (or whatever you like) so it looks tidy in Gaming Mode. </li>
+            <li> <strong>Leave Proton turned OFF:</strong> Under <strong>Properties → Compatibility</strong>, make sure <em>Force the use of a specific Steam Play compatibility tool</em> is <strong>unchecked</strong>. </li>
+          </ol>
+        </div>
+      </section>
+      <section id="return-to-gaming-mode-launch-load-game-files" class="step">
+        <h2>5. Return to Gaming Mode, Launch &amp; Load Game Files</h2>
+        <div class="prose">
+          <ol>
+            <li>Double-click the <strong>Return to Gaming Mode</strong> shortcut on the desktop.</li>
+            <li>Go to <strong>Library</strong> → <strong>Non-Steam</strong>, select <strong>JLR Next</strong>, and press <strong>Play</strong>.<img src="assets/img/steam-deck/start-screen.webp" width="820" height="513" alt="JLR Next start screen" loading="lazy"></li>
+            <li> <strong>Check your controls:</strong> Your Steam Deck's built-in controls should work right away in both the menus and matches (listed as <strong>"Steam Deck"</strong> for Player 1, no keyboard required). </li>
+            <li> <strong>Load your original game files (one-time setup):</strong>
+            <ul>
+              <li>On first launch, the game modes will be disabled until you load the original game files.</li>
+              <li>Select <strong>Load Game Files</strong>, browse to where you saved <code>Jonah_Lomu_Rugby_1998.zip</code> (still zipped!), and click <strong>Open</strong>.<img src="assets/img/steam-deck/load-game-files.webp" width="820" height="513" alt="Selecting Jonah_Lomu_Rugby_1998.zip in the Downloads folder" loading="lazy"></li>
+              <li><strong>Wait about 10 seconds</strong> — it can take a moment to load.</li>
+              <li>Once loaded, <strong>Load Game Files</strong> will disappear and the game modes will unlock.</li>
+            </ul> </li>
+            <li> <strong>You're all set!</strong> You only need to load the game files once. For every session after this, just launch <strong>JLR Next</strong> from Gaming Mode and jump straight into a match. </li>
+          </ol>
+        </div>
+      </section>
+      <section id="quick-troubleshooting" class="plain">
+        <h2>Quick Troubleshooting</h2>
+        <div class="prose">
+          <ul>
+            <li> <strong>I can't see <code>JLR.x86_64</code> in Steam's Browse window:</strong> Make sure the file filter dropdown at the bottom of the window is set to <strong>All Files</strong>. </li>
+            <li> <strong>The game won't start:</strong>
+            <ol>
+              <li>Check <strong>Properties → Compatibility</strong> in Steam and make sure Proton is <strong>disabled</strong>.</li>
+              <li>In Dolphin, right-click <code>JLR.x86_64</code> → <strong>Properties → Permissions</strong> and make sure <strong>Is executable</strong> is ticked.</li>
+            </ol> </li>
+            <li> <strong>Controls aren't responding in the menus:</strong> Make sure you launched the game through <strong>Steam</strong> (Gaming Mode), not by double-clicking the file directly in Dolphin. If needed, exit the game and check the Steam controller configuration for JLR Next. </li>
+            <li> <strong>Something seems stuck after loading the game files:</strong> Exit JLR Next completely and relaunch it. </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div>
+      <img src="assets/img/JLR_Logo_Black.png" width="328" height="68" alt="JLR">
+      <p>We just love rugby.</p>
+    </div>
+    <nav aria-label="Social">
+      <a href="https://www.patreon.com/JLR">Patreon</a>
+      <a href="https://www.threads.net/@jlrugbynz">Threads</a>
+      <a href="https://www.youtube.com/@jlrnz">YouTube</a>
+      <a href="https://www.tiktok.com/@jlrugbynz">TikTok</a>
+      <a href="https://www.instagram.com/jlrugbynz/">Instagram</a>
+      <a href="https://www.reddit.com/user/jlrugbynz/">Reddit</a>
+    </nav>
+    <p>Copyright © Just Love Rugby Limited</p>
+  </footer>
 </body>
-
 </html>
