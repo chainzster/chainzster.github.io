@@ -73,11 +73,15 @@ footer nav a{color:var(--ink);padding:8px 0}
 aside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:16px 0 24px;font-size:16px}
 aside ol,aside ul{list-style:none;margin:0;padding:0}
 aside a{color:var(--ink);text-decoration:none}aside a:hover{color:var(--blue);text-decoration:underline}
-.yr{border-top:3px solid var(--ink);padding:6px 0 16px}
+.grp{border-top:3px solid var(--ink);padding:8px 0 10px;font-size:15px;color:var(--soft)}
+.grp b{display:block;color:var(--ink);font-size:24px;line-height:1.1;font-stretch:62%;font-weight:800}
+.yr+.grp{margin-top:12px}
+.yr{border-top:1px solid var(--line);padding:6px 0 16px}
 .yr b{display:block;padding:2px 0 4px}
 .idx ol{display:flex;flex-wrap:wrap}
 .idx a{display:grid;place-items:center;width:35px;height:38px;text-decoration:underline}
 .idx li:nth-child(6n+1) a{justify-items:start}
+.idx li a[href*="next-"]{width:42px;justify-items:start}
 .idx a{font-stretch:62%;font-weight:800;font-size:20px;line-height:1.2}
 .toc li{border-top:1px solid var(--line)}.toc a{display:block;padding:9px 0;line-height:1.35}
 .rel{border-top:3px solid var(--ink);padding:16px 0 64px}
@@ -119,6 +123,7 @@ aside{position:static;max-height:none;padding:0 0 32px}
 .yr{display:grid;grid-template-columns:58px 1fr;border-top-width:1px;padding:8px 0}
 .yr b{padding-top:10px}
 .idx a,.idx li:nth-child(6n+1) a{width:44px;height:44px;justify-items:center}
+.idx li a[href*="next-"]{width:44px;justify-items:center}
 .toc{border-bottom:1px solid var(--line);margin-bottom:28px;padding:0}
 .toc a{padding:11px 0}
 }
