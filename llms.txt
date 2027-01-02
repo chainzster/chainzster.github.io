@@ -5,11 +5,11 @@
 ## Site Overview
 
 - Homepage: https://jlr.nz/ — Introduction and download call-to-action
-- History: https://jlr.nz/history.html — Background and history of the mod
-- Download: https://jlr.nz/download.html — JLR Next for Windows, Apple Silicon Mac and Steam Deck
-- Install: https://jlr.nz/install.html — How to install JLR and add the original game
-- Support: https://jlr.nz/support.html — Help and troubleshooting
-- Windows guide: https://jlr.nz/windows.html — How to install JLR Next on Windows
-- Mac guide: https://jlr.nz/mac.html — How to install JLR Next on Mac
-- Steam Deck guide: https://jlr.nz/steam-deck.html — How to install JLR Next on Steam Deck
-- Contact: https://jlr.nz/contact.html — Contact the team
+- History: https://jlr.nz/history — Background and history of the mod
+- Download: https://jlr.nz/download — JLR Next for Windows, Apple Silicon Mac and Steam Deck
+- Install: https://jlr.nz/install — How to install JLR and add the original game
+- Support: https://jlr.nz/support — Help and troubleshooting
+- Windows guide: https://jlr.nz/windows — How to install JLR Next on Windows
+- Mac guide: https://jlr.nz/mac — How to install JLR Next on Mac
+- Steam Deck guide: https://jlr.nz/steam-deck — How to install JLR Next on Steam Deck
+- Contact: https://jlr.nz/contact — Contact the team
