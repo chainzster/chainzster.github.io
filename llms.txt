@@ -1,6 +1,6 @@
 # Jonah Lomu Rugby Mod (JLR)
 
-> JLR is an updated version of the classic Jonah Lomu Rugby video game for Windows 64-bit.
+> JLR is an updated version of the classic Jonah Lomu Rugby video game for Windows 64-bit. It is free and requires your own copy of the original 1997 game.
 
 ## Site Overview
 
